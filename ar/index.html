@@ -10,7 +10,10 @@
 <meta property="og:title" content="Abdullah Habashy · Marketing, Media & Communications Lead">
 <meta property="og:description" content="I plan where media budgets go and how campaigns reach people in Saudi Arabia.">
 <meta property="og:type" content="profile">
-<meta property="og:image" content="og-image.png">
+<meta property="og:image" content="https://abdullahhabashy.me/og-share.jpg">
+<meta property="og:image:alt" content="Abdullah Habashy, Marketing, Media &amp; Communications Lead, Riyadh">
+<meta property="og:url" content="https://abdullahhabashy.me/">
+<meta name="twitter:image" content="https://abdullahhabashy.me/og-share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1E3D'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='27' font-weight='700' fill='%23C9A14A' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
@@ -504,7 +507,7 @@ const isDark=()=>theme?theme==="dark":matchMedia("(prefers-color-scheme: dark)")
 const setTheme=()=>{const h=document.documentElement;if(theme)h.dataset.theme=theme;else delete h.dataset.theme};setTheme();
 try{lang=localStorage.getItem("ah-lang")==="ar"?"ar":"en"}catch(e){}
 if(/\/ar(\/|$)/.test(location.pathname))lang="ar";
-if(CFG.siteUrl){const u=CFG.siteUrl.replace(/\/$/,"");[["en",u+"/"],["ar",u+"/ar/"],["x-default",u+"/"]].forEach(([l,h])=>{const k=document.createElement("link");k.rel="alternate";k.hreflang=l;k.href=h;document.head.append(k)});document.querySelector('meta[property="og:image"]').content=u+"/og-image.png"}
+if(CFG.siteUrl){const u=CFG.siteUrl.replace(/\/$/,"");[["en",u+"/"],["ar",u+"/ar/"],["x-default",u+"/"]].forEach(([l,h])=>{const k=document.createElement("link");k.rel="alternate";k.hreflang=l;k.href=h;document.head.append(k)});document.querySelector('meta[property="og:image"]').content=u+"/og-share.jpg"}
 if(CFG.plausibleDomain){const s=document.createElement("script");s.defer=true;s.dataset.domain=CFG.plausibleDomain;s.src="https://plausible.io/js/script.js";document.head.append(s)}
 const v=s=>typeof s==="string"&&s[0]==="§"?`<span class="tbc">${L.tbc}: ${s.slice(1)}</span>`:s;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
