@@ -5,7 +5,7 @@ backend:
   branch: main
 media_folder: img/uploads
 public_folder: /img/uploads
-site_url: https://abdullah-habashy.netlify.app
+site_url: https://abdullahhabashy.me
 editor:
   preview: false
 collections:
