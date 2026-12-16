@@ -1,0 +1,46 @@
+{
+  "toolsTitle_en": "Toolkit",
+  "toolsTitle_ar": "الأدوات",
+  "tools": [
+    "Meta Ads Manager",
+    "Google Ads",
+    "TikTok Ads",
+    "Snapchat Ads",
+    "X Ads",
+    "LinkedIn Campaign Manager",
+    "YouTube Ads",
+    "GA4",
+    "Google Tag Manager",
+    "Looker Studio",
+    "Search Console",
+    "WordPress",
+    "Zoho Projects",
+    "Figma",
+    "Claude",
+    "ChatGPT",
+    "NotebookLM",
+    "Railway"
+  ],
+  "eduTitle_en": "Education",
+  "eduTitle_ar": "التعليم",
+  "degree_en": "BA in Translation",
+  "degree_ar": "بكالوريوس الترجمة",
+  "school_en": "Faculty of Languages & Translation, Al-Azhar University, Cairo · 2007 – 2011",
+  "school_ar": "كلية اللغات والترجمة، جامعة الأزهر، القاهرة · 2007 – 2011",
+  "langTitle_en": "Languages",
+  "langTitle_ar": "اللغات",
+  "languages": [
+    {
+      "name_en": "Arabic",
+      "name_ar": "العربية",
+      "level_en": "Native",
+      "level_ar": "اللغة الأم"
+    },
+    {
+      "name_en": "English",
+      "name_ar": "الإنجليزية",
+      "level_en": "Fluent",
+      "level_ar": "بطلاقة"
+    }
+  ]
+}

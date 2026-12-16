@@ -1,0 +1,43 @@
+{
+  "title_en": "What I do",
+  "title_ar": "نطاق عملي",
+  "subtitle_en": "Five areas I own, from plan to report.",
+  "subtitle_ar": "خمسة مجالات أتولاها، من الخطة إلى التقرير.",
+  "items": [
+    {
+      "icon": "layers",
+      "title_en": "Integrated media planning",
+      "title_ar": "تخطيط إعلامي متكامل",
+      "text_en": "Digital and offline in one plan: TV, radio, OOH, search, social and influencers, each with a clear role.",
+      "text_ar": "الرقمي والتقليدي في خطة واحدة: البحث ومنصات التواصل والإعلانات الخارجية والمؤثرون، ولكل قناة دور واضح."
+    },
+    {
+      "icon": "pie",
+      "title_en": "Budgets by channel and city",
+      "title_ar": "ميزانيات حسب القناة والمدينة",
+      "text_en": "Every riyal has a channel, a city and a phase before launch.",
+      "text_ar": "كل ريال له قناة ومدينة ومرحلة قبل الإطلاق."
+    },
+    {
+      "icon": "users",
+      "title_en": "Agency and stakeholder leadership",
+      "title_ar": "قيادة الوكالات وأصحاب المصلحة",
+      "text_en": "I lead a 13-person team, brief media owners and creators, and keep approvals moving.",
+      "text_ar": "أوجّه الوكالات، وأنسّق مع فرق العميل، وأحافظ على سير الاعتمادات."
+    },
+    {
+      "icon": "web",
+      "title_en": "Website and CMS delivery",
+      "title_ar": "تسليم المواقع وأنظمة المحتوى",
+      "text_en": "From sitemap and content to Arabic layouts, testing, CMS training and acceptance.",
+      "text_ar": "من خريطة الموقع والمحتوى إلى مراجعة التصاميم العربية والاختبار والتدريب والاستلام."
+    },
+    {
+      "icon": "chart",
+      "title_en": "Reporting and live dashboards",
+      "title_ar": "تقارير ولوحات متابعة مباشرة",
+      "text_en": "Spend and results in one view, so decisions happen while the campaign runs.",
+      "text_ar": "الإنفاق والنتائج في شاشة واحدة، لتُتخذ القرارات أثناء الحملة."
+    }
+  ]
+}

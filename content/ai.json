@@ -1,0 +1,26 @@
+{
+  "title_en": "AI-assisted work",
+  "title_ar": "أعمال بمساعدة الذكاء الاصطناعي",
+  "subtitle_en": "Tools I build with AI to plan, track and report faster. A supporting skill.",
+  "subtitle_ar": "أدوات أبنيها بالذكاء الاصطناعي لأخطط وأتابع وأكتب التقارير أسرع، كمهارة مساندة.",
+  "cards": [
+    {
+      "title_en": "TPAC live media dashboard",
+      "title_ar": "لوحة متابعة مباشرة لحملة هيئة المسرح",
+      "text_en": "Built with AI tools. It reads the media plan PDF and schedule to set up the plan, flags mismatches for review, and pulls live data every hour from the TikTok, Meta, Snapchat, X and Google Ads APIs. It tracks spend against plan, reach, top creatives and phase pacing, with PDF and PowerPoint export.",
+      "text_ar": "بُنيت بأدوات الذكاء الاصطناعي. تقرأ ملف الخطة الإعلامية PDF والجدول الزمني لبناء الخطة، وتنبّه إلى أي اختلافات للمراجعة، وتسحب البيانات كل ساعة من واجهات TikTok وMeta وSnapchat وX وGoogle Ads. وتتابع الإنفاق مقابل الخطة، والوصول، وأفضل الإعلانات، وسير المراحل، مع تصدير التقارير PDF وPowerPoint."
+    },
+    {
+      "title_en": "AI Intelligent Dashboard (Bind Solutions)",
+      "title_ar": "لوحة التشغيل الذكية (Bind Solutions)",
+      "text_en": "Designed and prototyped an AI marketing operations platform: campaigns, media planning, content calendar, influencers, approvals and reporting, with an AI assistant that drafts bilingual reports and a Figma-linked interface. Wrote the full developer handoff.",
+      "text_ar": "صممت نموذجًا أوليًا لمنصة تشغيل تسويقي بالذكاء الاصطناعي: الحملات والتخطيط الإعلامي وتقويم المحتوى والمؤثرون والاعتمادات والتقارير، مع مساعد ذكي يصيغ تقارير ثنائية اللغة وواجهة مرتبطة بـ Figma. وكتبت دليل التسليم الكامل للمطورين."
+    },
+    {
+      "title_en": "Website wireframe system (BIND)",
+      "title_ar": "نظام الإطارات الشبكية للمواقع (BIND)",
+      "text_en": "A Figma-ready UX blueprint: sitemap, user flows, responsive wireframes, components and Arabic RTL support.",
+      "text_ar": "مخطط تجربة مستخدم جاهز لـ Figma: خريطة الموقع، ومسارات المستخدم، وإطارات متجاوبة، ومكونات، ودعم كامل للعربية من اليمين لليسار."
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+# Content editor for the portfolio (Sveltia CMS). Open /admin on the live site.
+backend:
+  name: github
+  repo: AbdullahHabashyy/abdullah-habashy-site
+  branch: main
+media_folder: img/uploads
+public_folder: /img/uploads
+site_url: https://abdullah-habashy.netlify.app
+editor:
+  preview: false
+collections:
+- name: content
+  label: Website content
+  files:
+  - name: work
+    label: Projects
+    file: content/work.json
+    format: json
+    fields:
+    - name: title_en
+      label: Section title (English)
+      widget: string
+      required: false
+    - name: title_ar
+      label: Section title (Arabic)
+      widget: string
+      required: false
+    - name: subtitle_en
+      label: Section subtitle (English)
+      widget: text
+      required: false
+    - name: subtitle_ar
+      label: Section subtitle (Arabic)
+      widget: text
+      required: false
+    - name: projects
+      label: Projects (the first 4 show larger)
+      widget: list
+      summary: '{{fields.title_en}}'
+      fields:
+      - name: id
+        label: Short code
+        widget: string
+        hint: Lowercase, no spaces, e.g. taif-rose. Used in the case-study link.
+      - name: category
+        label: Category
+        widget: select
+        options:
+        - label: Events & entertainment
+          value: ev
+        - label: Brand campaigns
+          value: brand
+        - label: Lead generation
+          value: lead
+        - label: Websites
+          value: web
+      - name: title_en
+        label: Project name (English)
+        widget: string
+        required: true
+      - name: title_ar
+        label: Project name (Arabic)
+        widget: string
+        required: true
+      - name: status_en
+        label: Status (English)
+        widget: string
+        required: false
+        hint: Leave empty when finished. Fill it (e.g. In progress) to show the 'In progress' badge.
+      - name: status_ar
+        label: Status (Arabic)
+        widget: string
+        required: false
+      - name: year_en
+        label: Year (English)
+        widget: string
+        required: false
+        hint: Start a value with § to show it as 'To confirm' on the site.
+      - name: year_ar
+        label: Year (Arabic)
+        widget: string
+        required: false
+      - name: role_en
+        label: My role (English)
+        widget: string
+        required: false
+      - name: role_ar
+        label: My role (Arabic)
+        widget: string
+        required: false
+      - name: client_en
+        label: Client (English)
+        widget: string
+        required: false
+      - name: client_ar
+        label: Client (Arabic)
+        widget: string
+        required: false
+      - name: cities_en
+        label: Cities (English)
+        widget: string
+        required: false
+      - name: cities_ar
+        label: Cities (Arabic)
+        widget: string
+        required: false
+      - name: channels_en
+        label: Channels (English)
+        widget: string
+        required: false
+      - name: channels_ar
+        label: Channels (Arabic)
+        widget: string
+        required: false
+      - name: summary_en
+        label: Card summary (1–2 lines) (English)
+        widget: text
+        required: false
+      - name: summary_ar
+        label: Card summary (1–2 lines) (Arabic)
+        widget: text
+        required: false
+      - name: challenge_en
+        label: Challenge (English)
+        widget: text
+        required: false
+      - name: challenge_ar
+        label: Challenge (Arabic)
+        widget: text
+        required: false
+      - name: did_en
+        label: What I did (up to 3 bullets) (English)
+        widget: list
+        required: false
+        field:
+          name: item
+          label: Item
+          widget: text
+      - name: did_ar
+        label: What I did (up to 3 bullets) (Arabic)
+        widget: list
+        required: false
+        field:
+          name: item
+          label: Item
+          widget: text
+      - name: outcome_en
+        label: Results sentence (English)
+        widget: text
+        required: false
+      - name: outcome_ar
+        label: Results sentence (Arabic)
+        widget: text
+        required: false
+      - name: results
+        label: Result numbers (tiles)
+        widget: list
+        required: false
+        summary: '{{fields.value}} {{fields.label_en}}'
+        hint: Only confirmed numbers. The first one also shows on the card.
+        fields:
+        - name: value
+          label: Number
+          widget: string
+        - name: label_en
+          label: Label (English)
+          widget: string
+          required: false
+        - name: label_ar
+          label: Label (Arabic)
+          widget: string
+          required: false
+      - name: photos
+        label: Photos
+        widget: list
+        required: false
+        hint: The first photo is the card cover. Landscape works best.
+        field:
+          name: photo
+          label: Photo
+          widget: image
+    - name: alsoTitle_en
+      label: '''Also worked on'' label (English)'
+      widget: string
+      required: false
+    - name: alsoTitle_ar
+      label: '''Also worked on'' label (Arabic)'
+      widget: string
+      required: false
+    - name: also_en
+      label: Also worked on (English)
+      widget: list
+      required: false
+      field:
+        name: item
+        label: Item
+        widget: text
+    - name: also_ar
+      label: Also worked on (Arabic)
+      widget: list
+      required: false
+      field:
+        name: item
+        label: Item
+        widget: text
+  - name: home
+    label: 'Top of page: headline, numbers & chart'
+    file: content/home.json
+    format: json
+    fields:
+    - name: badge_en
+      label: Availability badge (English)
+      widget: string
+      required: false
+    - name: badge_ar
+      label: Availability badge (Arabic)
+      widget: string
+      required: false
+    - name: role_en
+      label: Job title line (English)
+      widget: string
+      required: false
+    - name: role_ar
+      label: Job title line (Arabic)
+      widget: string
+      required: false
+    - name: bigNumber_en
+      label: Big number (English)
+      widget: string
+      required: false
+      hint: e.g. SAR 120M+ (counts up when the page opens)
+    - name: bigNumber_ar
+      label: Big number (Arabic)
+      widget: string
+      required: false
+    - name: headline_en
+      label: Headline after the number (English)
+      widget: text
+      required: false
+    - name: headline_ar
+      label: Headline after the number (Arabic)
+      widget: text
+      required: false
+    - name: stats
+      label: Numbers strip
+      widget: list
+      summary: '{{fields.value}} {{fields.label_en}}'
+      fields:
+      - name: value
+        label: Number
+        widget: string
+        hint: e.g. 12+ or 1B+
+      - name: label_en
+        label: Label (English)
+        widget: string
+        required: false
+      - name: label_ar
+        label: Label (Arabic)
+        widget: string
+        required: false
+    - name: chartTitle_en
+      label: Chart title (English)
+      widget: string
+      required: false
+    - name: chartTitle_ar
+      label: Chart title (Arabic)
+      widget: string
+      required: false
+    - name: chartNote_en
+      label: Chart footnote (English)
+      widget: string
+      required: false
+    - name: chartNote_ar
+      label: Chart footnote (Arabic)
+      widget: string
+      required: false
+    - name: bars
+      label: Chart bars
+      widget: list
+      summary: '{{fields.name_en}} · {{fields.label}}'
+      fields:
+      - name: name_en
+        label: Campaign (English)
+        widget: string
+        required: false
+      - name: name_ar
+        label: Campaign (Arabic)
+        widget: string
+        required: false
+      - name: value
+        label: Value (number only, sets bar length)
+        widget: number
+        value_type: float
+      - name: label
+        label: Value shown
+        widget: string
+        hint: e.g. 120.1M
+  - name: scope
+    label: What I do (scope cards)
+    file: content/scope.json
+    format: json
+    fields:
+    - name: title_en
+      label: Section title (English)
+      widget: string
+      required: false
+    - name: title_ar
+      label: Section title (Arabic)
+      widget: string
+      required: false
+    - name: subtitle_en
+      label: Section subtitle (English)
+      widget: string
+      required: false
+    - name: subtitle_ar
+      label: Section subtitle (Arabic)
+      widget: string
+      required: false
+    - name: items
+      label: Cards
+      widget: list
+      summary: '{{fields.title_en}}'
+      fields:
+      - name: icon
+        label: Icon
+        widget: select
+        options: &id001
+        - label: Layers (media planning)
+          value: layers
+        - label: Pie chart (budgets)
+          value: pie
+        - label: People (leadership)
+          value: users
+        - label: Browser (websites)
+          value: web
+        - label: Bar chart (reporting)
+          value: chart
+        - label: Clipboard (brief)
+          value: brief
+        - label: Target (audience)
+          value: target
+        - label: Calendar (planning)
+          value: plan
+        - label: Trend line (launch & results)
+          value: trend
+      - name: title_en
+        label: Title (English)
+        widget: string
+        required: false
+      - name: title_ar
+        label: Title (Arabic)
+        widget: string
+        required: false
+      - name: text_en
+        label: Text (English)
+        widget: text
+        required: false
+      - name: text_ar
+        label: Text (Arabic)
+        widget: text
+        required: false
+  - name: process
+    label: How I work (steps)
+    file: content/process.json
+    format: json
+    fields:
+    - name: title_en
+      label: Section title (English)
+      widget: string
+      required: false
+    - name: title_ar
+      label: Section title (Arabic)
+      widget: string
+      required: false
+    - name: subtitle_en
+      label: Section subtitle (English)
+      widget: string
+      required: false
+    - name: subtitle_ar
+      label: Section subtitle (Arabic)
+      widget: string
+      required: false
+    - name: steps
+      label: Steps
+      widget: list
+      summary: '{{fields.title_en}}'
+      fields:
+      - name: icon
+        label: Icon
+        widget: select
+        options: *id001
+      - name: title_en
+        label: Title (English)
+        widget: string
+        required: false
+      - name: title_ar
+        label: Title (Arabic)
+        widget: string
+        required: false
+      - name: text_en
+        label: Text (English)
+        widget: text
+        required: false
+      - name: text_ar
+        label: Text (Arabic)
+        widget: text
+        required: false
+  - name: ai
+    label: AI-assisted work
+    file: content/ai.json
+    format: json
+    fields:
+    - name: title_en
+      label: Section title (English)
+      widget: string
+      required: false
+    - name: title_ar
+      label: Section title (Arabic)
+      widget: string
+      required: false
+    - name: subtitle_en
+      label: Section subtitle (English)
+      widget: string
+      required: false
+    - name: subtitle_ar
+      label: Section subtitle (Arabic)
+      widget: string
+      required: false
+    - name: cards
+      label: Cards (the first one shows the dashboard screenshots)
+      widget: list
+      summary: '{{fields.title_en}}'
+      fields:
+      - name: title_en
+        label: Title (English)
+        widget: string
+        required: false
+      - name: title_ar
+        label: Title (Arabic)
+        widget: string
+        required: false
+      - name: text_en
+        label: Text (English)
+        widget: text
+        required: false
+      - name: text_ar
+        label: Text (Arabic)
+        widget: text
+        required: false
+  - name: career
+    label: Career
+    file: content/career.json
+    format: json
+    fields:
+    - name: headline_en
+      label: Headline (English)
+      widget: string
+      required: false
+    - name: headline_ar
+      label: Headline (Arabic)
+      widget: string
+      required: false
+    - name: paragraphs_en
+      label: Intro paragraphs (English)
+      widget: list
+      required: false
+      field:
+        name: item
+        label: Item
+        widget: text
+    - name: paragraphs_ar
+      label: Intro paragraphs (Arabic)
+      widget: list
+      required: false
+      field:
+        name: item
+        label: Item
+        widget: text
+    - name: pathTitle_en
+      label: Timeline title (English)
+      widget: string
+      required: false
+    - name: pathTitle_ar
+      label: Timeline title (Arabic)
+      widget: string
+      required: false
+    - name: path
+      label: Jobs (newest first)
+      widget: list
+      summary: '{{fields.years_en}} · {{fields.title_en}}'
+      fields:
+      - name: years_en
+        label: Years (English)
+        widget: string
+        required: false
+      - name: years_ar
+        label: Years (Arabic)
+        widget: string
+        required: false
+      - name: title_en
+        label: Job title (English)
+        widget: string
+        required: false
+      - name: title_ar
+        label: Job title (Arabic)
+        widget: string
+        required: false
+      - name: org_en
+        label: Company, city (English)
+        widget: string
+        required: false
+      - name: org_ar
+        label: Company, city (Arabic)
+        widget: string
+        required: false
+      - name: text_en
+        label: What I did (English)
+        widget: text
+        required: false
+      - name: text_ar
+        label: What I did (Arabic)
+        widget: text
+        required: false
+      - name: note_en
+        label: Small note (optional) (English)
+        widget: string
+        required: false
+      - name: note_ar
+        label: Small note (optional) (Arabic)
+        widget: string
+        required: false
+  - name: skills
+    label: Skills, education & languages
+    file: content/skills.json
+    format: json
+    fields:
+    - name: toolsTitle_en
+      label: Tools title (English)
+      widget: string
+      required: false
+    - name: toolsTitle_ar
+      label: Tools title (Arabic)
+      widget: string
+      required: false
+    - name: tools
+      label: Tools
+      widget: list
+      field:
+        name: tool
+        label: Tool
+        widget: string
+    - name: eduTitle_en
+      label: Education title (English)
+      widget: string
+      required: false
+    - name: eduTitle_ar
+      label: Education title (Arabic)
+      widget: string
+      required: false
+    - name: degree_en
+      label: Degree (English)
+      widget: string
+      required: false
+    - name: degree_ar
+      label: Degree (Arabic)
+      widget: string
+      required: false
+    - name: school_en
+      label: University and years (English)
+      widget: string
+      required: false
+    - name: school_ar
+      label: University and years (Arabic)
+      widget: string
+      required: false
+    - name: langTitle_en
+      label: Languages title (English)
+      widget: string
+      required: false
+    - name: langTitle_ar
+      label: Languages title (Arabic)
+      widget: string
+      required: false
+    - name: languages
+      label: Languages
+      widget: list
+      summary: '{{fields.name_en}}'
+      fields:
+      - name: name_en
+        label: Language (English)
+        widget: string
+        required: false
+      - name: name_ar
+        label: Language (Arabic)
+        widget: string
+        required: false
+      - name: level_en
+        label: Level (English)
+        widget: string
+        required: false
+      - name: level_ar
+        label: Level (Arabic)
+        widget: string
+        required: false
+  - name: settings
+    label: Contact & settings
+    file: content/settings.json
+    format: json
+    fields:
+    - name: email
+      label: Email
+      widget: string
+    - name: linkedin
+      label: LinkedIn link
+      widget: string
+    - name: linkedinLabel
+      label: LinkedIn text shown
+      widget: string
+    - name: phone
+      label: Phone / WhatsApp
+      widget: string
+      hint: With country code, e.g. +966 5X XXX XXXX
+    - name: cvUrl
+      label: CV (PDF)
+      widget: file
+      required: false
+      hint: Upload a new CV here to replace the download.
+    - name: formEndpoint
+      label: Form endpoint (optional)
+      widget: string
+      required: false
+      hint: Empty = the contact form opens the visitor's email app.
+    - name: contactTitle_en
+      label: Contact heading (English)
+      widget: string
+      required: false
+    - name: contactTitle_ar
+      label: Contact heading (Arabic)
+      widget: string
+      required: false
+    - name: contactText_en
+      label: Contact text (English)
+      widget: text
+      required: false
+    - name: contactText_ar
+      label: Contact text (Arabic)
+      widget: text
+      required: false

@@ -1,0 +1,36 @@
+{
+  "title_en": "How I work",
+  "title_ar": "طريقة عملي",
+  "subtitle_en": "One process from brief to report.",
+  "subtitle_ar": "مسار واحد من الموجز إلى التقرير.",
+  "steps": [
+    {
+      "icon": "brief",
+      "title_en": "Brief",
+      "title_ar": "الموجز",
+      "text_en": "Objective, audience, markets, timing and what success looks like.",
+      "text_ar": "الهدف والجمهور والأسواق والتوقيت ومعيار النجاح."
+    },
+    {
+      "icon": "target",
+      "title_en": "Audience & channels",
+      "title_ar": "الجمهور والقنوات",
+      "text_en": "Who we need to reach, and which channel does which job.",
+      "text_ar": "من نريد الوصول إليه، وما دور كل قناة."
+    },
+    {
+      "icon": "plan",
+      "title_en": "Budget & phasing",
+      "title_ar": "الميزانية والمراحل",
+      "text_en": "Split by channel, city and phase, with KPIs for each line.",
+      "text_ar": "توزيع حسب القناة والمدينة والمرحلة، مع مؤشرات أداء لكل بند."
+    },
+    {
+      "icon": "trend",
+      "title_en": "Launch, optimise & report",
+      "title_ar": "الإطلاق والتحسين والتقارير",
+      "text_en": "Go live, move budget to what works, and report clearly to the client.",
+      "text_ar": "متابعة يومية، ونقل الميزانية إلى ما ينجح، وتقارير واضحة للعميل."
+    }
+  ]
+}
