@@ -2,7 +2,7 @@
   "title_en": "How I work",
   "title_ar": "طريقة عملي",
   "subtitle_en": "One process from brief to report.",
-  "subtitle_ar": "مسار واحد من الموجز إلى التقرير.",
+  "subtitle_ar": "مسار واحد من الموجز حتى التقرير.",
   "steps": [
     {
       "icon": "brief",
@@ -30,7 +30,7 @@
       "title_en": "Launch, optimise & report",
       "title_ar": "الإطلاق والتحسين والتقارير",
       "text_en": "Go live, move budget to what works, and report clearly to the client.",
-      "text_ar": "متابعة يومية، ونقل الميزانية إلى ما ينجح، وتقارير واضحة للعميل."
+      "text_ar": "متابعة يومية، وتحويل الميزانية إلى ما يحقق النتائج، وتقارير واضحة للعميل."
     }
   ]
 }

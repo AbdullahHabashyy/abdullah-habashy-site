@@ -1,12 +1,12 @@
 {
-  "badge_en": "Open to new roles · available immediately",
-  "badge_ar": "متاح لفرص جديدة · جاهز للبدء فورًا",
+  "badge_en": "Open to new roles · available to start now",
+  "badge_ar": "متاح لفرص جديدة، وجاهز للانضمام فورًا",
   "role_en": "Marketing, Media & Communications Lead · Riyadh",
   "role_ar": "قائد التسويق والإعلام والاتصال · الرياض",
   "bigNumber_en": "SAR 120M+",
-  "bigNumber_ar": "120M+",
-  "headline_en": "in media budgets managed — planned by channel, city and phase.",
-  "headline_ar": "ريال ميزانيات إعلامية أدرتها، موزّعة حسب القناة والمدينة والمرحلة.",
+  "bigNumber_ar": "+120 مليون ريال",
+  "headline_en": "Split by channel, city and campaign phase, then tracked daily through to the final report.",
+  "headline_ar": "موزّعة على القنوات والمدن ومراحل الحملة، مع متابعة يومية حتى التقرير الختامي.",
   "stats": [
     {
       "value": "12+",
@@ -21,19 +21,19 @@
     {
       "value": "1B+",
       "label_en": "impressions across paid media, earned media and PR",
-      "label_ar": "ظهور عبر الإعلام المدفوع والتغطية الإعلامية والعلاقات العامة"
+      "label_ar": "ظهور عبر الإعلان المدفوع والتغطية الإعلامية والعلاقات العامة"
     }
   ],
   "chartTitle_en": "Impressions by campaign",
   "chartTitle_ar": "الظهور حسب الحملة",
-  "chartNote_en": "TPAC: interim, Dec 2026. Gipsy Kings: Meta and TikTok only.",
-  "chartNote_ar": "هيئة المسرح: أرقام مرحلية، ديسمبر 2026. جيبسي كينغز: ميتا وتيك توك فقط.",
+  "chartNote_en": "TPAC: interim figures to 15 Dec 2026. Gipsy Kings: Meta and TikTok only.",
+  "chartNote_ar": "جولة هيئة المسرح: أرقام مرحلية حتى 15 ديسمبر 2026. حفل جيبسي كينغز: ميتا وتيك توك فقط.",
   "bars": [
     {
       "name_en": "TPAC 2026 Roadshow",
       "name_ar": "جولة هيئة المسرح 2026",
-      "value": 120.1,
-      "label": "120.1M"
+      "value": 147.3,
+      "label": "147.3M"
     },
     {
       "name_en": "Gipsy Kings concert",

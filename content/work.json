@@ -1,8 +1,8 @@
 {
-  "title_en": "Selected work",
-  "title_ar": "أعمال مختارة",
-  "subtitle_en": "Campaigns and projects from BIND and ADD Enterprise. Open any card for the full case study.",
-  "subtitle_ar": "حملات ومشاريع من BIND وADD Enterprise. افتح أي بطاقة لعرض دراسة الحالة كاملة.",
+  "title_en": "The work",
+  "title_ar": "الأعمال",
+  "subtitle_en": "Campaigns and projects from BIND and ADD Enterprise, with the media that ran. Open any project for the full case study.",
+  "subtitle_ar": "حملات ومشاريع نفّذتها في BIND وADD Enterprise. اختر أي مشروع لعرض دراسة الحالة كاملة.",
   "alsoTitle_en": "Also worked on:",
   "alsoTitle_ar": "شاركت أيضًا في:",
   "also_en": [
@@ -17,20 +17,20 @@
       "category": "ev",
       "title_en": "TPAC 2026 Roadshow",
       "title_ar": "جولة هيئة المسرح والفنون الأدائية 2026",
-      "status_en": "In progress (interim figures, Dec 2026)",
-      "status_ar": "جارية (أرقام مرحلية، ديسمبر 2026)",
+      "status_en": "In progress (interim figures to 15 Dec 2026)",
+      "status_ar": "جارية (أرقام مرحلية حتى 15 ديسمبر 2026)",
       "year_en": "2026",
       "year_ar": "2026",
       "role_en": "Communications & media planning lead · BIND",
       "role_ar": "قائد الاتصال والتخطيط الإعلامي · BIND",
       "client_en": "Theatre and Performing Arts Commission",
       "client_ar": "هيئة المسرح والفنون الأدائية",
-      "cities_en": "Six cities, Saudi Arabia",
-      "cities_ar": "ست مدن في السعودية",
+      "cities_en": "Six stops: Riyadh, Dammam, Qassim, Hail, Taif, Jeddah",
+      "cities_ar": "ست محطات: الرياض والدمام والقصيم وحائل والطائف وجدة",
       "channels_en": "TikTok, Instagram, Snapchat, X, YouTube, influencers",
       "channels_ar": "تيك توك، إنستغرام، سناب شات، X، يوتيوب، مؤثرون",
       "summary_en": "SAR 600K paid media and influencer budget, phased city by city for a six-city roadshow.",
-      "summary_ar": "ميزانية 600 ألف ريال للإعلام المدفوع والمؤثرين، موزّعة مرحليًا مدينة تلو الأخرى لجولة في ست مدن.",
+      "summary_ar": "ميزانية 600 ألف ريال للإعلان المدفوع والمؤثرين، موزّعة على محطات الجولة مدينةً بعد مدينة.",
       "challenge_en": "Reach audiences in six cities, each with its own roadshow dates.",
       "challenge_ar": "الوصول إلى الجمهور في ست مدن، لكل منها مواعيد مختلفة للجولة.",
       "did_en": [
@@ -43,28 +43,28 @@
         "بنيت لوحة متابعة مباشرة بالذكاء الاصطناعي لضبط وتيرة الإنفاق والميزانية.",
         "قدت الاتصال لجولة المدن الست."
       ],
-      "outcome_en": "120.1M impressions with 68% of the budget spent; 165% of booked impressions at a CPM 36% below booked (interim, Dec 2026).",
-      "outcome_ar": "120.1 مليون ظهور مع صرف 68% من الميزانية؛ 165% من الظهور المحجوز وتكلفة ألف ظهور أقل من المحجوز بنسبة 36% (أرقام مرحلية، ديسمبر 2026).",
+      "outcome_en": "147.3M paid impressions, 27,077 visitors across five stops, 93 influencers, and 301 media items in 95 outlets (interim figures to 15 Dec 2026).",
+      "outcome_ar": "147.3 مليون ظهور عبر الإعلان المدفوع، و27,077 زائرًا في خمس محطات، و93 مؤثرًا، و301 مادة إعلامية في 95 وسيلة (أرقام مرحلية حتى 15 ديسمبر 2026).",
       "results": [
         {
-          "value": "120.1M",
-          "label_en": "impressions (interim)",
-          "label_ar": "ظهور (أرقام مرحلية)"
+          "value": "147.3M",
+          "label_en": "paid impressions",
+          "label_ar": "ظهور عبر الإعلان المدفوع"
         },
         {
-          "value": "68%",
-          "label_en": "of budget spent",
-          "label_ar": "من الميزانية مصروفة"
+          "value": "27,077",
+          "label_en": "visitors across five stops",
+          "label_ar": "زائرًا في خمس محطات"
         },
         {
-          "value": "165%",
-          "label_en": "of booked impressions",
-          "label_ar": "من الظهور المحجوز"
+          "value": "93",
+          "label_en": "influencers",
+          "label_ar": "مؤثرًا"
         },
         {
-          "value": "36%",
-          "label_en": "lower CPM than booked",
-          "label_ar": "انخفاض تكلفة الألف ظهور عن المحجوز"
+          "value": "301",
+          "label_en": "media items in 95 outlets",
+          "label_ar": "مادة إعلامية في 95 وسيلة"
         }
       ],
       "photos": [
@@ -123,7 +123,36 @@
         "img/projects/smf-14.webp",
         "img/projects/smf-15.webp",
         "img/projects/smf-16.webp"
-      ]
+      ],
+      "media": {
+        "social": [
+          "img/media/smf-social-01.webp",
+          "img/media/smf-social-02.webp",
+          "img/media/smf-social-03.webp",
+          "img/media/smf-social-04.webp",
+          "img/media/smf-social-05.webp",
+          "img/media/smf-social-06.webp"
+        ],
+        "press": [
+          "img/media/smf-press-01.webp",
+          "img/media/smf-press-02.webp",
+          "img/media/smf-press-03.webp",
+          "img/media/smf-press-04.webp"
+        ],
+        "video": [
+          "img/media/smf-video-01.webp",
+          "img/media/smf-video-02.webp",
+          "img/media/smf-video-03.webp",
+          "img/media/smf-video-04.webp"
+        ],
+        "ooh": [
+          "img/media/smf-ooh-01.webp",
+          "img/media/smf-ooh-02.webp",
+          "img/media/smf-ooh-03.webp",
+          "img/media/smf-ooh-04.webp",
+          "img/media/smf-ooh-05.webp"
+        ]
+      }
     },
     {
       "id": "tuwaiq",
@@ -211,8 +240,8 @@
     {
       "id": "iltiqaa",
       "category": "ev",
-      "title_en": "Iltiqaa — Saudi–Brazilian arts encounter",
-      "title_ar": "التقاء — الفنون السعودية البرازيلية",
+      "title_en": "Iltiqaa: Saudi–Brazilian arts encounter",
+      "title_ar": "التقاء: الفنون السعودية البرازيلية",
       "status_en": "",
       "status_ar": "",
       "year_en": "2025",
@@ -226,7 +255,7 @@
       "channels_en": "Influencers, X, TikTok, Instagram, Snapchat, press",
       "channels_ar": "مؤثرون، X، تيك توك، إنستغرام، سناب شات، صحافة",
       "summary_en": "Project manager for the Saudi–Brazil cultural event: 7.3K attendees, 78+ influencers and 18M media views.",
-      "summary_ar": "مدير مشروع الفعالية الثقافية السعودية البرازيلية: 7.3 ألف زائر، وأكثر من 78 مؤثرًا، و18 مليون مشاهدة إعلامية.",
+      "summary_ar": "إدارة مشروع الفعالية الثقافية السعودية البرازيلية: 7.3 آلاف زائر، وأكثر من 78 مؤثرًا، و18 مليون مشاهدة إعلامية.",
       "challenge_en": "Bring Saudi and Brazilian arts together for one audience at one event.",
       "challenge_ar": "جمع الفنون السعودية والبرازيلية لجمهور واحد في فعالية واحدة.",
       "did_en": [
@@ -273,7 +302,28 @@
         "img/projects/iltiqaa-12.webp",
         "img/projects/iltiqaa-13.webp",
         "img/projects/iltiqaa-14.webp"
-      ]
+      ],
+      "media": {
+        "social": [
+          "img/media/iltiqaa-social-01.webp",
+          "img/media/iltiqaa-social-02.webp",
+          "img/media/iltiqaa-social-03.webp",
+          "img/media/iltiqaa-social-04.webp",
+          "img/media/iltiqaa-social-05.webp",
+          "img/media/iltiqaa-social-06.webp"
+        ],
+        "press": [
+          "img/media/iltiqaa-press-01.webp",
+          "img/media/iltiqaa-press-02.webp",
+          "img/media/iltiqaa-press-03.webp",
+          "img/media/iltiqaa-press-04.webp",
+          "img/media/iltiqaa-press-05.webp"
+        ],
+        "video": [
+          "img/media/iltiqaa-video-01.webp",
+          "img/media/iltiqaa-video-02.webp"
+        ]
+      }
     },
     {
       "id": "gipsy",
@@ -371,8 +421,8 @@
     {
       "id": "wooden",
       "category": "ev",
-      "title_en": "Wooden Ships Festival — Shiraa 2",
-      "title_ar": "مهرجان السفن الخشبية — شراع 2",
+      "title_en": "Wooden Ships Festival: Shiraa 2",
+      "title_ar": "مهرجان السفن الخشبية: شراع 2",
       "status_en": "",
       "status_ar": "",
       "year_en": "2026",

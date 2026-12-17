@@ -2,7 +2,7 @@
   "title_en": "What I do",
   "title_ar": "نطاق عملي",
   "subtitle_en": "Five areas I own, from plan to report.",
-  "subtitle_ar": "خمسة مجالات أتولاها، من الخطة إلى التقرير.",
+  "subtitle_ar": "خمسة مجالات أتولاها من التخطيط حتى التقرير.",
   "items": [
     {
       "icon": "layers",
@@ -16,14 +16,14 @@
       "title_en": "Budgets by channel and city",
       "title_ar": "ميزانيات حسب القناة والمدينة",
       "text_en": "Every riyal has a channel, a city and a phase before launch.",
-      "text_ar": "كل ريال له قناة ومدينة ومرحلة قبل الإطلاق."
+      "text_ar": "لكل ريال قناة ومدينة ومرحلة محددة قبل الإطلاق."
     },
     {
       "icon": "users",
       "title_en": "Agency and stakeholder leadership",
-      "title_ar": "قيادة الوكالات وأصحاب المصلحة",
+      "title_ar": "إدارة الوكالات والتنسيق مع الجهات ذات العلاقة",
       "text_en": "I lead a 13-person team, brief media owners and creators, and keep approvals moving.",
-      "text_ar": "أوجّه الوكالات، وأنسّق مع فرق العميل، وأحافظ على سير الاعتمادات."
+      "text_ar": "أوجّه الوكالات، وأنسّق مع فرق العميل، وأتابع مسار الاعتمادات."
     },
     {
       "icon": "web",
@@ -35,9 +35,9 @@
     {
       "icon": "chart",
       "title_en": "Reporting and live dashboards",
-      "title_ar": "تقارير ولوحات متابعة مباشرة",
+      "title_ar": "التقارير ولوحات المتابعة المباشرة",
       "text_en": "Spend and results in one view, so decisions happen while the campaign runs.",
-      "text_ar": "الإنفاق والنتائج في شاشة واحدة، لتُتخذ القرارات أثناء الحملة."
+      "text_ar": "الإنفاق والنتائج في شاشة واحدة، ليُتخذ القرار أثناء الحملة لا بعدها."
     }
   ]
 }

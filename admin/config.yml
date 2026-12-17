@@ -34,7 +34,7 @@ collections:
       widget: text
       required: false
     - name: projects
-      label: Projects (the first 4 show larger)
+      label: Projects
       widget: list
       summary: '{{fields.title_en}}'
       fields:
@@ -179,6 +179,16 @@ collections:
           name: photo
           label: Photo
           widget: image
+      - name: media
+        label: Media from the reports (social, press, video, OOH)
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - {name: social, label: Social posts, widget: list, required: false, field: {name: image, label: Image, widget: image}}
+        - {name: press, label: Press coverage, widget: list, required: false, field: {name: image, label: Image, widget: image}}
+        - {name: video, label: Video stills, widget: list, required: false, field: {name: image, label: Image, widget: image}}
+        - {name: ooh, label: Out-of-home, widget: list, required: false, field: {name: image, label: Image, widget: image}}
     - name: alsoTitle_en
       label: '''Also worked on'' label (English)'
       widget: string
