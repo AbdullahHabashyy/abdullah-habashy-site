@@ -17,8 +17,8 @@
       "category": "ev",
       "title_en": "TPAC 2026 Roadshow",
       "title_ar": "جولة هيئة المسرح والفنون الأدائية 2026",
-      "status_en": "In progress (interim figures to 15 Dec 2026)",
-      "status_ar": "جارية (أرقام مرحلية حتى 15 ديسمبر 2026)",
+      "status_en": "",
+      "status_ar": "",
       "year_en": "2026",
       "year_ar": "2026",
       "role_en": "Communications & media planning lead · BIND",
@@ -67,12 +67,17 @@
           "label_ar": "مادة إعلامية في 95 وسيلة"
         }
       ],
-      "photos": [
-        "img/tpac-overview.jpg",
-        "img/tpac-reach-creatives.jpg",
-        "img/tpac-phase-pacing.jpg",
-        "img/tpac-m-daily-trend.jpg"
-      ]
+      "photos": [],
+      "media": {
+        "dash": [
+          "img/tpac-overview.jpg",
+          "img/tpac-phase-pacing.jpg",
+          "img/tpac-reach-creatives.jpg",
+          "img/tpac-m-daily-trend.jpg",
+          "img/tpac-m-phase-timeline.jpg",
+          "img/tpac-m-connections.jpg"
+        ]
+      }
     },
     {
       "id": "smf",
@@ -103,9 +108,30 @@
         "خططت الإعلام التلفزيوني والإذاعي والرقمي للمنتدى وفومكس والجائزة.",
         "حددت أدوار القنوات ومراحل الحملة."
       ],
-      "outcome_en": "§results",
-      "outcome_ar": "§النتائج",
-      "results": [],
+      "outcome_en": "Campaign totals from the media report (15 Nov 2023 to 25 Feb 2024): 179M+ impressions, 87M+ views, 450.3K engagements and 13K+ posts, plus 40 bridge faces across Riyadh from 7 to 20 Feb 2024 and 540+ press, TV and radio items.",
+      "outcome_ar": "إجمالي الحملة حسب التقرير الإعلامي (15 نوفمبر 2023 إلى 25 فبراير 2024): أكثر من 179 مليون ظهور، وأكثر من 87 مليون مشاهدة، و450.3 ألف تفاعل، وأكثر من 13 ألف منشور، إضافة إلى 40 واجهة على جسور الرياض من 7 إلى 20 فبراير 2024، وأكثر من 540 مادة في الصحف والتلفزيون والإذاعة.",
+      "results": [
+        {
+          "value": "179M+",
+          "label_en": "impressions",
+          "label_ar": "ظهور"
+        },
+        {
+          "value": "87M+",
+          "label_en": "views",
+          "label_ar": "مشاهدة"
+        },
+        {
+          "value": "450.3K",
+          "label_en": "engagements",
+          "label_ar": "تفاعل"
+        },
+        {
+          "value": "40",
+          "label_en": "bridge faces across Riyadh",
+          "label_ar": "واجهة على جسور الرياض"
+        }
+      ],
       "photos": [
         "img/projects/smf-01.webp",
         "img/projects/smf-02.webp",
@@ -116,7 +142,6 @@
         "img/projects/smf-07.webp",
         "img/projects/smf-08.webp",
         "img/projects/smf-09.webp",
-        "img/projects/smf-10.webp",
         "img/projects/smf-11.webp",
         "img/projects/smf-12.webp",
         "img/projects/smf-13.webp",
@@ -183,9 +208,25 @@
         "قدت التخطيط الإعلامي المتكامل لنسخة 2023.",
         "تابعت تنفيذ القنوات وضبط الميزانية."
       ],
-      "outcome_en": "§results",
-      "outcome_ar": "§النتائج",
-      "results": [],
+      "outcome_en": "30 sculptors created permanent public works in a live symposium from 8 January to 10 February 2023, with 15 panel talks (event final report).",
+      "outcome_ar": "صنع 30 نحاتًا أعمالًا فنية عامة دائمة في ملتقى نحت حي من 8 يناير إلى 10 فبراير 2023، ورافقته 15 جلسة حوارية (حسب التقرير الختامي للفعالية).",
+      "results": [
+        {
+          "value": "30",
+          "label_en": "sculptors from around the world",
+          "label_ar": "نحاتًا من أنحاء العالم"
+        },
+        {
+          "value": "34",
+          "label_en": "days of live sculpting",
+          "label_ar": "يومًا من النحت الحي"
+        },
+        {
+          "value": "15",
+          "label_en": "panel talks",
+          "label_ar": "جلسة حوارية"
+        }
+      ],
       "photos": [
         "img/projects/tuwaiq-01.webp",
         "img/projects/tuwaiq-02.webp",
@@ -193,7 +234,6 @@
         "img/projects/tuwaiq-04.webp",
         "img/projects/tuwaiq-05.webp",
         "img/projects/tuwaiq-06.webp",
-        "img/projects/tuwaiq-07.webp",
         "img/projects/tuwaiq-08.webp",
         "img/projects/tuwaiq-09.webp",
         "img/projects/tuwaiq-10.webp",
@@ -290,13 +330,11 @@
       "photos": [
         "img/projects/iltiqaa-01.webp",
         "img/projects/iltiqaa-02.webp",
-        "img/projects/iltiqaa-03.webp",
         "img/projects/iltiqaa-04.webp",
         "img/projects/iltiqaa-05.webp",
         "img/projects/iltiqaa-06.webp",
         "img/projects/iltiqaa-07.webp",
         "img/projects/iltiqaa-08.webp",
-        "img/projects/iltiqaa-09.webp",
         "img/projects/iltiqaa-10.webp",
         "img/projects/iltiqaa-11.webp",
         "img/projects/iltiqaa-12.webp",
@@ -310,7 +348,9 @@
           "img/media/iltiqaa-social-03.webp",
           "img/media/iltiqaa-social-04.webp",
           "img/media/iltiqaa-social-05.webp",
-          "img/media/iltiqaa-social-06.webp"
+          "img/media/iltiqaa-social-06.webp",
+          "img/media/iltiqaa-social-07.webp",
+          "img/media/iltiqaa-social-08.webp"
         ],
         "press": [
           "img/media/iltiqaa-press-01.webp",
@@ -359,11 +399,30 @@
           "value": "32.8M",
           "label_en": "impressions on Meta and TikTok",
           "label_ar": "ظهور على ميتا وتيك توك"
+        },
+        {
+          "value": "11.6M",
+          "label_en": "TikTok video views",
+          "label_ar": "مشاهدة فيديو على تيك توك"
+        },
+        {
+          "value": "14M",
+          "label_en": "reach on Meta",
+          "label_ar": "وصول على ميتا"
         }
       ],
       "photos": [
         "img/projects/gipsy-01.webp"
-      ]
+      ],
+      "media": {
+        "social": [
+          "img/media/gipsy-social-01.webp",
+          "img/media/gipsy-social-02.webp",
+          "img/media/gipsy-social-03.webp",
+          "img/media/gipsy-social-04.webp",
+          "img/media/gipsy-social-05.webp"
+        ]
+      }
     },
     {
       "id": "saudimade",
@@ -406,6 +465,11 @@
           "label_ar": "مشاهدة فيديو"
         },
         {
+          "value": "38K+",
+          "label_en": "clicks",
+          "label_ar": "نقرة"
+        },
+        {
           "value": "SAR 87K",
           "label_en": "spend",
           "label_ar": "ريال إنفاق"
@@ -445,9 +509,25 @@
       "did_ar": [
         "§ما قمت به"
       ],
-      "outcome_en": "§results",
-      "outcome_ar": "§النتائج",
-      "results": [],
+      "outcome_en": "Festival final report: 2.2M reach and 1.3K engagements on the festival hashtags, with 86% positive audience sentiment.",
+      "outcome_ar": "حسب التقرير الختامي للمهرجان: وصول 2.2 مليون وتفاعل 1.3 ألف على وسوم المهرجان، مع انطباع إيجابي لدى الجمهور بنسبة 86%.",
+      "results": [
+        {
+          "value": "2.2M",
+          "label_en": "hashtag reach",
+          "label_ar": "وصول عبر الوسوم"
+        },
+        {
+          "value": "86%",
+          "label_en": "positive sentiment",
+          "label_ar": "انطباع إيجابي"
+        },
+        {
+          "value": "1.3K",
+          "label_en": "hashtag engagements",
+          "label_ar": "تفاعل على الوسوم"
+        }
+      ],
       "photos": [
         "img/projects/wooden-01.webp",
         "img/projects/wooden-02.webp",
@@ -456,7 +536,16 @@
         "img/projects/wooden-05.webp",
         "img/projects/wooden-06.webp",
         "img/projects/wooden-07.webp"
-      ]
+      ],
+      "media": {
+        "social": [
+          "img/media/wooden-social-01.webp",
+          "img/media/wooden-social-02.webp",
+          "img/media/wooden-social-03.webp",
+          "img/media/wooden-social-04.webp",
+          "img/media/wooden-social-05.webp"
+        ]
+      }
     },
     {
       "id": "jax",
@@ -521,9 +610,78 @@
         "استخدمت نماذج الاستقطاب على لينكدإن للوصول إلى صنّاع القرار.",
         "حددت هدف تكلفة مستقلًا لكل عميل محتمل حسب الجمهور."
       ],
-      "outcome_en": "§results",
-      "outcome_ar": "§النتائج",
-      "results": [],
+      "outcome_en": "Campaign report: 1.16B media reach, 1,250 media publications including 980 press articles and 85 TV segments, and 82+ influencers.",
+      "outcome_ar": "حسب تقرير الحملة: وصول إعلامي 1.16 مليار، و1,250 مادة إعلامية منها 980 مقالًا صحفيًا و85 فقرة تلفزيونية، وأكثر من 82 مؤثرًا.",
+      "results": [
+        {
+          "value": "1.16B",
+          "label_en": "media reach",
+          "label_ar": "وصول إعلامي"
+        },
+        {
+          "value": "980",
+          "label_en": "press articles",
+          "label_ar": "مقالًا صحفيًا"
+        },
+        {
+          "value": "85",
+          "label_en": "TV segments",
+          "label_ar": "فقرة تلفزيونية"
+        },
+        {
+          "value": "82+",
+          "label_en": "influencers",
+          "label_ar": "مؤثرًا"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "zood",
+      "category": "lead",
+      "title_en": "Zood Real Estate",
+      "title_ar": "زود العقارية",
+      "status_en": "",
+      "status_ar": "",
+      "year_en": "§year",
+      "year_ar": "§السنة",
+      "role_en": "§role",
+      "role_ar": "§الدور",
+      "client_en": "Zood Real Estate",
+      "client_ar": "زود العقارية",
+      "cities_en": "§city",
+      "cities_ar": "§المدينة",
+      "channels_en": "Snapchat and TikTok lead ads",
+      "channels_ar": "إعلانات جمع العملاء على سناب شات وتيك توك",
+      "summary_en": "Lead generation on Snapchat and TikTok: 411K impressions, 403K video views and 350+ leads.",
+      "summary_ar": "حملة لجمع العملاء المحتملين على سناب شات وتيك توك: 411 ألف ظهور، و403 آلاف مشاهدة فيديو، وأكثر من 350 عميلًا محتملًا.",
+      "challenge_en": "§challenge",
+      "challenge_ar": "§التحدي",
+      "did_en": [
+        "Ran lead campaigns on Snapchat and TikTok."
+      ],
+      "did_ar": [
+        "أدار حملات جمع العملاء المحتملين على سناب شات وتيك توك."
+      ],
+      "outcome_en": "411K impressions, 403K video views and 350+ leads (campaign report).",
+      "outcome_ar": "411 ألف ظهور، و403 آلاف مشاهدة فيديو، وأكثر من 350 عميلًا محتملًا (حسب تقرير الحملة).",
+      "results": [
+        {
+          "value": "350+",
+          "label_en": "leads",
+          "label_ar": "عميل محتمل"
+        },
+        {
+          "value": "411K",
+          "label_en": "impressions",
+          "label_ar": "ظهور"
+        },
+        {
+          "value": "403K",
+          "label_en": "video views",
+          "label_ar": "مشاهدة فيديو"
+        }
+      ],
       "photos": []
     },
     {

@@ -22,13 +22,24 @@
       "value": "1B+",
       "label_en": "impressions across paid media, earned media and PR",
       "label_ar": "ظهور عبر الإعلان المدفوع والتغطية الإعلامية والعلاقات العامة"
+    },
+    {
+      "value": "14",
+      "label_en": "campaigns and projects in the work below",
+      "label_ar": "حملة ومشروعًا في قسم الأعمال"
     }
   ],
   "chartTitle_en": "Impressions by campaign",
   "chartTitle_ar": "الظهور حسب الحملة",
-  "chartNote_en": "TPAC: interim figures to 15 Dec 2026. Gipsy Kings: Meta and TikTok only.",
-  "chartNote_ar": "جولة هيئة المسرح: أرقام مرحلية حتى 15 ديسمبر 2026. حفل جيبسي كينغز: ميتا وتيك توك فقط.",
+  "chartNote_en": "Saudi Media Forum: all social impressions, Nov 2023 to Feb 2024. TPAC: paid, interim to 15 Dec 2026. Gipsy Kings: Meta and TikTok only. Source: campaign reports.",
+  "chartNote_ar": "المنتدى السعودي للإعلام: إجمالي الظهور على منصات التواصل من نوفمبر 2023 إلى فبراير 2024. جولة هيئة المسرح: إعلان مدفوع، أرقام مرحلية حتى 15 ديسمبر 2026. جيبسي كينغز: ميتا وتيك توك فقط. المصدر: تقارير الحملات.",
   "bars": [
+    {
+      "name_en": "Saudi Media Forum / FOMEX",
+      "name_ar": "المنتدى السعودي للإعلام / فومكس",
+      "value": 179,
+      "label": "179M"
+    },
     {
       "name_en": "TPAC 2026 Roadshow",
       "name_ar": "جولة هيئة المسرح 2026",
