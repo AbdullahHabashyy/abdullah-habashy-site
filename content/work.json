@@ -43,18 +43,33 @@
         "بنيت لوحة متابعة مباشرة بالذكاء الاصطناعي لضبط وتيرة الإنفاق والميزانية.",
         "قدت الاتصال لجولة المدن الست."
       ],
-      "outcome_en": "147.3M paid impressions, 27,077 visitors across five stops, 93 influencers, and 301 media items in 95 outlets (interim figures to 15 Dec 2026).",
-      "outcome_ar": "147.3 مليون ظهور عبر الإعلان المدفوع، و27,077 زائرًا في خمس محطات، و93 مؤثرًا، و301 مادة إعلامية في 95 وسيلة (أرقام مرحلية حتى 15 ديسمبر 2026).",
+      "outcome_en": "Live dashboard, data to 21 Dec 2026: 168.1M paid impressions, 149.5% of the impressions booked, at a SAR 3.49 blended CPM against SAR 5.32 booked, and 830K+ engagements on TikTok, Instagram and X. Campaign report to 15 Dec: 27,077 visitors across five stops, 93 influencers and 301 media items in 95 outlets.",
+      "outcome_ar": "حسب لوحة المتابعة حتى 21 ديسمبر 2026: 168.1 مليون ظهور مدفوع، أي 149.5% من الظهور المحجوز، بتكلفة 3.49 ريال لكل ألف ظهور مقابل 5.32 ريال محجوزة، وأكثر من 830 ألف تفاعل على تيك توك وإنستغرام وإكس. وحسب تقرير الحملة حتى 15 ديسمبر: 27,077 زائرًا في خمس محطات، و93 مؤثرًا، و301 مادة إعلامية في 95 وسيلة.",
       "results": [
         {
-          "value": "147.3M",
-          "label_en": "paid impressions",
-          "label_ar": "ظهور عبر الإعلان المدفوع"
+          "value": "168.1M",
+          "label_en": "paid impressions to 21 Dec",
+          "label_ar": "ظهور مدفوع حتى 21 ديسمبر"
+        },
+        {
+          "value": "149.5%",
+          "label_en": "of booked impressions",
+          "label_ar": "من الظهور المحجوز"
         },
         {
           "value": "27,077",
           "label_en": "visitors across five stops",
           "label_ar": "زائرًا في خمس محطات"
+        },
+        {
+          "value": "SAR 3.49",
+          "label_en": "CPM, against SAR 5.32 booked",
+          "label_ar": "تكلفة الألف ظهور مقابل 5.32 ريال محجوزة"
+        },
+        {
+          "value": "830K+",
+          "label_en": "engagements on TikTok, Instagram and X",
+          "label_ar": "تفاعل على تيك توك وإنستغرام وإكس"
         },
         {
           "value": "93",
