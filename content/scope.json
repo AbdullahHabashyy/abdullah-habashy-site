@@ -1,8 +1,8 @@
 {
   "title_en": "What I do",
   "title_ar": "نطاق عملي",
-  "subtitle_en": "Five areas I own, from plan to report.",
-  "subtitle_ar": "خمسة مجالات أتولاها من التخطيط حتى التقرير.",
+  "subtitle_en": "Six areas I own, from plan to report.",
+  "subtitle_ar": "ستة مجالات أتولاها من التخطيط حتى التقرير.",
   "items": [
     {
       "icon": "layers",
@@ -19,11 +19,18 @@
       "text_ar": "لكل ريال قناة ومدينة ومرحلة محددة قبل الإطلاق."
     },
     {
-      "icon": "users",
-      "title_en": "Agency and stakeholder leadership",
-      "title_ar": "إدارة الوكالات والتنسيق مع الجهات ذات العلاقة",
-      "text_en": "I lead a 13-person team, brief media owners and creators, and keep approvals moving.",
-      "text_ar": "أوجّه الوكالات، وأنسّق مع فرق العميل، وأتابع مسار الاعتمادات."
+      "icon": "plan",
+      "title_en": "Project management",
+      "title_ar": "إدارة المشاريع",
+      "text_en": "I lead a 13-person team and run projects end to end: scope, timeline, budget, agencies and vendors, through to delivery and the final report.",
+      "text_ar": "أقود فريقًا من 13 شخصًا، وأدير المشاريع من البداية إلى النهاية: النطاق والجدول الزمني والميزانية والوكالات والموردين، حتى التسليم والتقرير الختامي."
+    },
+    {
+      "icon": "target",
+      "title_en": "Product launches",
+      "title_ar": "إطلاق المنتجات",
+      "text_en": "Launch plans for products and events: audience, channel mix, launch-day media and the report after.",
+      "text_ar": "خطط إطلاق للمنتجات والفعاليات: الجمهور، ومزيج القنوات، وإعلام يوم الإطلاق، والتقرير بعده."
     },
     {
       "icon": "web",
