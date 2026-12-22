@@ -460,7 +460,8 @@ nav a::after{border-radius:0;height:2px;background:var(--gold)}
 #cards .cd:has(.mst) .rh{grid-column:1/-1}#cards .cd:has(.mst) .mst{grid-row:2/span 2;margin:12px 0 0}
 #cards .cd:has(.mst) .nums{grid-column:2;grid-template-columns:1fr;margin:12px 0 10px}#cards .cd:has(.mst) .nums div{padding:14px 16px}
 #cards .cd:has(.mst) .nums b{font-size:40px}}
-@media(min-width:980px){#cards .cd:last-child:nth-child(even){grid-column:1/-1!important}#cards .cd:has(.mst) .chips2{grid-column:2}}.mpan.m-dash img{object-position:top left}
+#cards .cd:has(.mst) .chips2{grid-column:2}}
+@media(min-width:980px){#cards .cd:last-child:nth-child(even){grid-column:1/-1!important}}.mpan.m-dash img{object-position:top left}
 .cd .vc{position:absolute;top:2px;inset-inline-end:0;display:none}
 @media(hover:hover){.cd:hover{transform:none!important;border-color:var(--border)}.cd:hover h3{color:var(--accent)}.cd:hover .th img{transform:scale(1.07)}.cd:hover .chips2 span{border-color:color-mix(in srgb,var(--accent) 55%,transparent)}}
 .cd.pop{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
@@ -522,6 +523,48 @@ dialog{background:var(--bg);border-radius:0;width:min(880px,calc(100% - 32px))}
 .mbar .btn{border-radius:0}.tbc{border-radius:0}
 @media(prefers-reduced-motion:reduce){.tick>div{animation:none}.hpx img{transform:none}}
 
+
+/* ===== v4.2: portrait + curved corners everywhere (one radius scale) ===== */
+:root{--rl:20px;--rm:14px;--rs:12px}
+.who{display:flex;align-items:center;gap:14px;margin-top:18px}.who .nm{margin:0}
+.ava{flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--gold,#D3AE6A);background:#1a2638}
+@media(max-width:760px){.ava{width:56px;height:56px}}
+.pf{position:relative;margin:0 0 26px!important;max-width:420px!important;border-radius:var(--rl);overflow:hidden;border:1px solid var(--border);background:#1a2638}
+.pf img{width:100%!important;height:auto!important;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block;border-radius:0!important}
+.pf figcaption{position:absolute;inset:auto 0 0 0;margin:0!important;padding:70px 20px 18px;background:linear-gradient(to bottom,transparent,rgba(7,17,31,.94));color:#F1EAD9!important}
+.pf figcaption b{display:block;font:800 28px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase}
+[dir=rtl] .pf figcaption b{font:700 26px/1.3 var(--fd);letter-spacing:0;text-transform:none}
+.pf figcaption span{display:block;margin-top:6px;font-size:14.5px;color:#C9CFD8}
+@media(max-width:820px){.pf{max-width:100%!important}}
+.me{display:flex;align-items:center;gap:14px;margin-bottom:18px}.me b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+[dir=rtl] .me b{font:700 20px/1.3 var(--fd);letter-spacing:0;text-transform:none}.me span{display:block;margin-top:3px;font-size:14px;color:var(--muted)}
+/* controls */
+.btn,.ib,.fc,.chip,.chips2 span,.mbar .btn,.tbc,#tt,.si,.mtabs button,input,textarea,select,.onair,.dh .bdg,.lt1,.lt2,.mtabs{border-radius:var(--rs)!important}
+.mtabs{overflow:hidden;padding:0}.mtabs button{border-radius:0!important}
+.btn:focus-visible,.ib:focus-visible{outline-offset:3px}
+/* cards and panels */
+.cd{border-radius:var(--rl)!important;border:1px solid var(--border)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;padding:16px!important}
+.cards{gap:14px!important;border-top:0!important;margin-top:20px!important}
+@media(min-width:980px){.cards{column-gap:20px!important;row-gap:20px!important}}
+.strip .th,.strip .th img,.nums div,.board div,.mst,.fr{border-radius:var(--rm)!important;overflow:hidden}
+.strip .th img{border-radius:0!important}
+.mst .sr i,.mst .sr em{border-radius:99px}
+.scope li,.ai>div,.lk li,.fm,.qs figure{border-radius:var(--rl)!important}
+.scope li{border:1px solid var(--border)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;padding:18px!important}
+.st li{border-radius:0!important}
+.shots figure,.shots img,.mpan a,.mpan img{border-radius:var(--rm)!important}
+.mpan a{overflow:hidden}.mpan a img{border-radius:0!important}
+.rt>div{border-radius:var(--rm)!important;border:1px solid var(--border)!important;border-top:1px solid var(--border)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;padding:14px 16px!important}
+.rt{gap:10px!important}
+/* stats as curved tiles */
+.stats{gap:12px!important;border-top:0!important}
+.stats>div{border:1px solid var(--border)!important;border-radius:var(--rl)!important;background:color-mix(in srgb,var(--ink) 3%,transparent)!important;padding:18px 18px 16px!important}
+.stats>div+div{padding-inline-start:18px!important}
+/* overlays */
+dialog{border-radius:var(--rl)!important}
+@media(max-width:640px){dialog{border-radius:var(--rl) var(--rl) 0 0!important}}
+#mnav{border-radius:var(--rl) var(--rl) 0 0}
+.mbar{border-radius:var(--rl) var(--rl) 0 0}
 </style>
 
 <dialog id="cs" aria-labelledby="csT"></dialog>
@@ -813,7 +856,7 @@ const draw=()=>{
   <span class="onair"><i></i>${T.onair}</span></div>
  <div class="w hero"><div class="hx">
  <h1><span class="lt1">${T.bigLab}</span><span class="big" dir="${lang==="ar"?"rtl":"ltr"}">${bigFmt(L.bigN)}</span><span class="lt2 h1l">${L.h1}</span></h1>
- <p class="nm">${L.name}<span>${L.role}</span></p><div class="av"><i></i>${L.av}</div>
+ <div class="who"><img class="ava" src="img/abdullah-avatar.webp" alt="${L.porA}" width="240" height="240" decoding="async"><p class="nm">${L.name}<span>${L.role}</span></p></div><div class="av"><i></i>${L.av}</div>
  <div class="acts"><a class="btn p" href="#work">${L.vw}${ic(I.ar,"dx")}</a><a class="btn" ${cvHref()}>${ic(I.dl)}${L.cv}</a></div>
  ${CFG.cvUrl?"":`<div class="note">${v("§"+L.cvNote)}</div>`}</div></div>
  <div class="tick" aria-hidden="true"><div>${[0,1].map(()=>T.tick.map(t=>`<span>${t}</span><i>/</i>`).join("")).join("")}</div></div>
@@ -837,7 +880,7 @@ ${CFG.clients.length?`<section class="band" style="padding-block:24px;border-bot
  <ol class="st">${L.proc.map(([t,d],i)=>`<li class="rv"><span class="si">${ic(I[(L.procI||PI)[i]]||I[PI[i%4]])}</span><h3 style="font-size:18px">${t}</h3><p>${d}</p></li>`).join("")}</ol>
 </div></section>
 <section class="band" id="career" data-sec><div class="w ab">
- <div class="rv"><figure class="pf"><picture><source srcset="img/abdullah-portrait.webp" type="image/webp"><img src="img/abdullah-portrait.jpg" alt="${L.porA}" width="800" height="1000" loading="lazy"></picture><figcaption class="mono">${L.name}</figcaption></figure><h2>${L.carH}</h2>${L.car.map(p=>`<p class="sub">${p}</p>`).join("")}</div>
+ <div class="rv"><figure class="pf"><img src="img/abdullah-card.webp" alt="${L.porA}" width="560" height="700" loading="lazy" decoding="async"><figcaption><b>${L.name}</b><span>${L.role}</span></figcaption></figure><h2>${L.carH}</h2>${L.car.map(p=>`<p class="sub">${p}</p>`).join("")}</div>
  <div class="rv"><h3 style="font-size:var(--t3)">${L.pathH}</h3><ol class="tl">${L.path.map(([y,t,o,d,n])=>`<li><div class="y">${y}</div><h4>${t}</h4><div style="font-weight:500">${o}</div><p>${d}</p>${n?`<em>${n}</em>`:""}</li>`).join("")}</ol></div>
 </div></section>
 ${CFG.quotes.length?`<section class="band" id="recs"><div class="w"><h2>${L.qH}</h2><div class="qs">${CFG.quotes.map(x=>`<figure><blockquote>“${esc(x.q)}”</blockquote><figcaption><b>${esc(x.name)}</b>${esc(x.title)}, ${esc(x.company)}</figcaption></figure>`).join("")}</div></div></section>`:""}
@@ -847,7 +890,7 @@ ${CFG.quotes.length?`<section class="band" id="recs"><div class="w"><h2>${L.qH}<
  <div class="rv"><h2>${L.lnH}</h2><dl class="dl">${L.ln.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl></div>
 </div></section>
 <section class="band" id="contact" data-sec><div class="w ct">
- <div class="rv"><h2>${L.ctH}</h2><p class="sub">${L.ctS}</p><ul class="lk">
+ <div class="rv"><div class="me"><img class="ava" src="img/abdullah-avatar.webp" alt="" width="240" height="240" loading="lazy"><div><b>${L.name}</b><span>${L.role}</span></div></div><h2>${L.ctH}</h2><p class="sub">${L.ctS}</p><ul class="lk">
   <li>${ic(I.mail)}<div><span>${L.lk.e}</span><a href="mailto:${CFG.email}" dir="ltr">${CFG.email}</a></div></li>
   <li>${ic(I.li)}<div><span>${L.lk.l}</span><a href="${CFG.linkedin}" target="_blank" rel="noopener" dir="ltr">${CFG.linkedinLabel}</a></div></li>
   <li>${ic(I.wa)}<div><span>${L.lk.p}</span>${CFG.phone?`<a href="https://wa.me/${CFG.phone.replace(/\D/g,"")}" target="_blank" rel="noopener" dir="ltr">${esc(CFG.phone)}</a>`:v(L.lk.pn)}</div></li></ul></div>
