@@ -39,9 +39,23 @@ for pno,by in foot:
 pg=d[0];lab='PORTFOLIO';url='abdullahhabashy.me'
 wl=FB.text_length(lab,8);wu=FB.text_length(url,12);padx=12;y0=40;h=32
 w=max(wl,wu)+2*padx;r=fitz.Rect(RIGHT-w,y0,RIGHT,y0+h)
-sh=pg.new_shape();sh.draw_rect(r,radius=.18);sh.finish(fill=NAVY,color=NAVY,width=0);sh.commit()
-pg.insert_text(fitz.Point(r.x0+padx,y0+12),lab,fontsize=8,fontname='CarB',fontfile=BOLD,color=GOLD)
-pg.insert_text(fitz.Point(r.x0+padx,y0+25.5),url,fontsize=12,fontname='CarB',fontfile=BOLD,color=(1,1,1))
+# the button is drawn as vector outlines, not text, so ATS parsers don't read "PORTFOLIO" between the name and the title.
+# The URL stays readable as text in the Portfolio section and the footers.
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.transformPen import TransformPen
+tt=TTFont(BOLD);gs=tt.getGlyphSet();cm=tt.getBestCmap();upm=tt['head'].unitsPerEm
+def outline(text,size,x,y):
+    pen=SVGPathPen(gs);k=size/upm
+    for ch in text:
+        g=cm[ord(ch)];gs[g].draw(TransformPen(pen,(k,0,0,-k,x,y)));x+=gs[g].width*k
+    return pen.getCommands()
+svg=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
+     f'<rect width="{w}" height="{h}" rx="{.18*h}" fill="#18344b"/>'
+     f'<path fill="#D4A64A" d="{outline(lab,8,padx,12)}"/>'
+     f'<path fill="#ffffff" d="{outline(url,12,padx,25.5)}"/></svg>')
+btn=fitz.open('pdf',fitz.open(stream=svg.encode(),filetype='svg').convert_to_pdf())
+pg.show_pdf_page(r,btn,0)
 pg.insert_link({'kind':fitz.LINK_URI,'from':r,'uri':URL})
 l,t=find_line(pg,'abdullahhabashyy@gmail.com');s=l['spans'][0];x0,ya,x1,yb=l['bbox']
 for txt,uri in [('abdullahhabashyy@gmail.com','mailto:abdullahhabashyy@gmail.com'),('linkedin.com/in/abdullah-ahmed90','https://www.linkedin.com/in/abdullah-ahmed90')]:
