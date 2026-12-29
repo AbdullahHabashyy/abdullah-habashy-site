@@ -659,6 +659,52 @@ dialog{border-radius:var(--rl)!important}
 @media(prefers-reduced-motion:reduce){.dash *{transition:none!important}}
 
 [dir=rtl] .dash .dn{direction:ltr;text-align:right;unicode-bidi:isolate}
+
+/* ===== hero: story feed (option 2) ===== */
+.hg{max-width:1240px;margin:0 auto;padding:6px clamp(10px,2vw,16px) 0}
+.hv3 .hg .hero{margin:0!important;max-width:none!important;padding:clamp(18px,3vw,30px) clamp(8px,1.6vw,16px) clamp(36px,5vw,64px)!important}
+.sty{position:relative;height:clamp(380px,56vh,480px);border-radius:var(--rl);overflow:hidden;background:#0C1A2D;isolation:isolate;touch-action:pan-y}
+@media(min-width:700px){.sty{height:clamp(520px,58vh,700px)}}
+@media(min-width:1024px){.hg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,4vw,64px);align-items:center;padding-top:20px;padding-bottom:clamp(40px,5vw,72px)}.sty-c{order:2}.hv3 .hg .hero{order:1;padding:0!important}.sty{height:clamp(560px,76vh,740px)}}
+.sty .sl{position:absolute;inset:0;visibility:hidden;overflow:hidden}
+.sty .sl.on{visibility:visible;z-index:1;animation:szi .85s cubic-bezier(.2,.7,.2,1)}
+.sty .sl.out{visibility:visible;z-index:0;opacity:0;animation:szo .85s ease}
+@keyframes szi{from{opacity:0;transform:scale(1.12);filter:blur(12px)}}@keyframes szo{from{opacity:1;transform:none}to{opacity:0;transform:scale(.95)}}
+.sty .sph,.sty .sbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sty .sdim{filter:brightness(.55)}.sty .sbg{filter:blur(22px) brightness(.42) saturate(1.2);transform:scale(1.2)}
+.sty .sfg{position:absolute;top:clamp(74px,9vh,100px);bottom:clamp(104px,13vh,140px);inset-inline:16px;width:calc(100% - 32px);height:auto;object-fit:contain;filter:drop-shadow(0 14px 30px rgb(0 0 0/.5))}
+.sfan{position:absolute;top:clamp(74px,9vh,100px);bottom:clamp(104px,13vh,140px);inset-inline:clamp(14px,5%,56px)}
+.sfan img{position:absolute;width:44%;height:86%;object-fit:cover;object-position:top;border-radius:12px;box-shadow:0 14px 34px rgb(0 0 0/.5);transform:rotate(var(--r));background:#13243B}
+.sty .sl.on .sfan img{animation:sdl .8s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(.25s + var(--d))}
+@keyframes sdl{from{opacity:0;transform:translate(var(--dx,70%),18%) rotate(22deg)}}[dir=rtl] .sfan img{--dx:-70%}
+.scard{position:absolute;inset-inline:clamp(16px,8%,72px);top:50%;transform:translateY(-50%);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:rgb(7 17 31/.86);border:1px solid rgb(241 234 217/.18);border-radius:16px;padding:clamp(16px,2.4vw,26px)}
+.scard b{display:block;font:700 clamp(26px,3.2vw,42px)/1 "Barlow Condensed",sans-serif;color:#E3B85C;unicode-bidi:isolate}
+.scard span{display:block;margin-top:6px;font:400 clamp(12.5px,1.2vw,15px)/1.4 var(--fb);color:#C9CFDA}
+.ssc{position:absolute;inset-inline:0;z-index:2;pointer-events:none}.ssc.t{top:0;height:130px;background:linear-gradient(rgb(7 17 31/.82),rgb(7 17 31/0))}.ssc.b{bottom:0;height:170px;background:linear-gradient(rgb(7 17 31/0),rgb(7 17 31/.9) 70%)}
+.sgs{position:absolute;top:12px;inset-inline:14px;z-index:3;display:flex;gap:4px}
+.sgs span{flex:1;height:3px;border-radius:2px;background:rgb(241 234 217/.32);overflow:hidden}
+.sgs i{display:block;height:100%;background:#F1EAD9;transform:scaleX(0);transform-origin:left}[dir=rtl] .sgs i{transform-origin:right}
+.sgs i.dn,.sgs i.cur{transform:none}.sgs i.pa{animation:spa 5.2s linear}.sgs i.pb{animation:spb 5.2s linear}@keyframes spa{from{transform:scaleX(0)}}@keyframes spb{from{transform:scaleX(0)}}
+@media(hover:hover){.sty:hover .sgs i{animation-play-state:paused}}.sty:has(:focus-visible) .sgs i{animation-play-state:paused}
+.stop{position:absolute;top:28px;inset-inline:14px;z-index:3}.skps{position:absolute;bottom:16px;inset-inline:14px;z-index:3}
+@media(min-width:700px){.sgs,.stop,.skps{inset-inline:22px}.stop{top:34px}.skps{bottom:24px}}
+.stc,.skp{display:none;margin:0}.stc.on,.skp.on{display:flex;animation:scp .6s .3s ease-out backwards}@keyframes scp{from{opacity:0;transform:translateY(8px)}}
+.stc{align-items:center;gap:8px;flex-wrap:wrap;font:500 clamp(14px,1.4vw,17px)/1.35 var(--fb);color:#F1EAD9}
+.sch{font:600 12px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border:1px solid rgb(241 234 217/.5);border-radius:8px}
+.sch.soc{background:#D4A64A;border-color:#D4A64A;color:#07111F}[dir=rtl] .sch{font:500 13px/1.25 var(--fd);letter-spacing:0;text-transform:none}
+.skp{flex-direction:column;align-items:flex-start}
+.skp b{font:700 clamp(36px,4.4vw,54px)/1 "Barlow Condensed",sans-serif;color:#E3B85C;unicode-bidi:isolate}
+.skp span{margin-top:4px;font:500 clamp(14px,1.3vw,17px)/1.35 var(--fb);color:#F1EAD9}
+.sar{position:absolute;top:50%;z-index:4;transform:translateY(-50%);width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:14px!important;border:1px solid rgb(241 234 217/.3);background:rgb(7 17 31/.55);color:#F1EAD9;cursor:pointer}
+.sar.sp{inset-inline-start:8px}.sar.sn{inset-inline-end:8px}
+@media(hover:hover){.sar:hover{background:#D4A64A;border-color:#D4A64A;color:#07111F}}
+@media(min-width:700px){.sar{width:52px;height:52px}.sar.sp{inset-inline-start:16px}.sar.sn{inset-inline-end:16px}}
+.sfl{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none}.sfl::-webkit-scrollbar{display:none}
+.sfc{flex:none;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;gap:7px;border:1px solid rgb(241 234 217/.3);border-radius:14px!important;background:transparent;color:#F1EAD9;font:600 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.sfc small{font:inherit;opacity:.6}.sfc[aria-pressed=true]{background:#F1EAD9;border-color:#F1EAD9;color:#07111F}[dir=rtl] .sfc{font:500 15px/1 var(--fd);letter-spacing:0;text-transform:none}
+@media(min-width:700px){.sfl{flex-wrap:wrap;overflow:visible}}
+.sar:focus-visible,.sfc:focus-visible{outline:2px solid #E3B85C;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.sty *{animation:none!important}}
 </style>
 
 <dialog id="cs" aria-labelledby="csT"></dialog>
@@ -677,7 +723,22 @@ const CFG={
  plausibleDomain:"",// e.g. "abdullahhabashy.com" — turns on privacy-friendly analytics
  clients:[],        // confirmed names only, e.g. ["Theatre and Performing Arts Commission","Saudi Media Forum","B.Life"]
  quotes:[],         // real quotes only: {q:"…", name:"…", title:"…", company:"…"}
- heroPhotos:[["img/media/smf-video-01.webp","Saudi Media Forum · TV spot","المنتدى السعودي للإعلام · إعلان تلفزيوني"],["img/media/smf-ooh-04.webp","Saudi Media Forum · bridge OOH, Riyadh","المنتدى السعودي للإعلام · إعلانات الجسور في الرياض"],["img/projects/iltiqaa-01.webp","Iltiqaa · on stage","التقاء · على المسرح"],["img/media/smf-social-02.webp","FOMEX · social post","فومكس · منشور على منصات التواصل","fit"],["img/media/iltiqaa-video-01.webp","Iltiqaa · campaign film","التقاء · الفيلم الترويجي"],["img/projects/smf-06.webp","FOMEX · exhibition floor","فومكس · أرض المعرض"],["img/media/smf-press-01.webp","Saudi Media Forum · press, Arab News","المنتدى السعودي للإعلام · تغطية Arab News","fit"],["img/projects/wooden-01.webp","Wooden Ships Festival · campaign visual","مهرجان السفن الخشبية · صورة الحملة"],["img/projects/gipsy-01.webp","Gipsy Kings concert · Riyadh","حفل جيبسي كينغز · الرياض"],["img/media/iltiqaa-social-03.webp","Iltiqaa · social post","التقاء · منشور على منصات التواصل","fit"],["img/media/smf-ooh-03.webp","Saudi Media Forum · bridge OOH, Riyadh","المنتدى السعودي للإعلام · إعلانات الجسور في الرياض"],["img/projects/tuwaiq-02.webp","Tuwaiq Sculpture · public display","ملتقى طويق للنحت · عرض للجمهور"],["img/media/smf-video-03.webp","Saudi Media Forum · TV end card","المنتدى السعودي للإعلام · خاتمة الإعلان","fit"],["img/projects/smf-02.webp","Saudi Media Forum · opening night","المنتدى السعودي للإعلام · حفل الافتتاح"]],
+ heroStory:[
+  {k:"photo",img:"img/media/smf-video-01.webp",cat:"tv",chip:["TV spot","إعلان تلفزيوني"],t:["Saudi Media Forum","المنتدى السعودي للإعلام"],n:"87M+",l:["views","مشاهدة"],alt:["Saudi Media Forum TV spot: a Riyadh tower with media fragments flying around it","إعلان المنتدى السعودي للإعلام: برج في الرياض تتطاير حوله قطع إعلامية"]},
+  {k:"quad",imgs:["img/media/smf-social-01.webp","img/media/smf-social-02.webp","img/media/smf-social-03.webp","img/media/smf-social-05.webp"],cat:"social",chip:["Social","منصات التواصل"],t:["Saudi Media Forum · FOMEX","المنتدى السعودي للإعلام · فومكس"],n:"450.3K",l:["engagements","تفاعل"],alt:["Saudi Media Forum and FOMEX posts on X","منشورات المنتدى السعودي للإعلام وفومكس على X"]},
+  {k:"photo",img:"img/media/smf-ooh-04.webp",cat:"camp",chip:["Out-of-home","إعلانات خارجية"],t:["Saudi Media Forum · Riyadh bridges","المنتدى السعودي للإعلام · جسور الرياض"],n:"40",l:["bridge faces across Riyadh","واجهة على جسور الرياض"],alt:["Saudi Media Forum ad on a Riyadh road bridge","إعلان المنتدى السعودي للإعلام على جسر في الرياض"]},
+  {k:"photo",img:"img/projects/gipsy-01.webp",cat:"event",chip:["Event","فعالية"],t:["Gipsy Kings concert · Riyadh","حفل جيبسي كينغز · الرياض"],n:"",l:["",""],alt:["Gipsy Kings concert with a full orchestra on stage in Riyadh","حفل جيبسي كينغز مع أوركسترا كاملة على المسرح في الرياض"]},
+  {k:"quad",imgs:["img/media/gipsy-social-01.webp","img/media/gipsy-social-02.webp","img/media/gipsy-social-03.webp","img/media/gipsy-social-04.webp"],cat:"social",chip:["Social","منصات التواصل"],t:["Gipsy Kings concert · Meta and TikTok","حفل جيبسي كينغز · ميتا وتيك توك"],n:"32.8M",l:["impressions on Meta and TikTok","ظهور على ميتا وتيك توك"],alt:["Gipsy Kings concert posts","منشورات حفل جيبسي كينغز"]},
+  {k:"photo",img:"img/projects/wooden-01.webp",cat:"camp",chip:["Campaign","حملة"],t:["Wooden Ships Festival: Shiraa 2","مهرجان السفن الخشبية: شراع 2"],n:"86%",l:["positive sentiment","انطباع إيجابي"],alt:["Wooden Ships Festival campaign visual: a boat between mangroves","صورة حملة مهرجان السفن الخشبية: قارب بين أشجار المانجروف"]},
+  {k:"quad",imgs:["img/media/wooden-social-01.webp","img/media/wooden-social-02.webp","img/media/wooden-social-03.webp","img/media/wooden-social-05.webp"],cat:"social",chip:["Social","منصات التواصل"],t:["Wooden Ships Festival · social","مهرجان السفن الخشبية · منصات التواصل"],n:"2.2M",l:["hashtag reach","وصول عبر الوسوم"],alt:["Wooden Ships Festival posts","منشورات مهرجان السفن الخشبية"]},
+  {k:"photo",img:"img/projects/iltiqaa-01.webp",cat:"event",chip:["Event","فعالية"],t:["Iltiqaa: Saudi–Brazilian arts encounter","التقاء: الفنون السعودية البرازيلية"],n:"7.3K",l:["attendees","زائر"],alt:["Iltiqaa performers on stage under giant umbrellas","فنانو التقاء على المسرح تحت مظلات ضخمة"]},
+  {k:"quad",imgs:["img/media/iltiqaa-social-02.webp","img/media/iltiqaa-social-03.webp","img/media/iltiqaa-social-04.webp","img/media/iltiqaa-social-06.webp"],cat:"social",chip:["Social","منصات التواصل"],t:["Iltiqaa · social","التقاء · منصات التواصل"],n:"18M",l:["media views","مشاهدة إعلامية"],alt:["Iltiqaa posts","منشورات التقاء"]},
+  {k:"photo",img:"img/projects/tuwaiq-11.webp",cat:"camp",chip:["Campaign","حملة"],t:["Tuwaiq Sculpture 2023 · campaign identity","ملتقى طويق للنحت 2023 · هوية الحملة"],n:"34",l:["days of live sculpting","يومًا من النحت الحي"],alt:["Tuwaiq Sculpture 2023 banners reading Energy of Harmony","لافتات ملتقى طويق للنحت 2023 بعنوان مدى الانسجام"]},
+  {k:"photo",img:"img/projects/tuwaiq-02.webp",cat:"event",chip:["Public display","عرض للجمهور"],t:["Tuwaiq Sculpture 2023","ملتقى طويق للنحت 2023"],n:"30",l:["sculptors from around the world","نحاتًا من أنحاء العالم"],alt:["A Tuwaiq sculpture on display in a public square","منحوتة من ملتقى طويق معروضة في ساحة عامة"]},
+  {k:"photo",img:"img/projects/smf-08.webp",cat:"event",chip:["Exhibition","معرض"],t:["FOMEX · exhibition floor","فومكس · أرض المعرض"],n:"",l:["",""],alt:["A media group stand at FOMEX with screens hanging above it","جناح مجموعة إعلامية في فومكس تعلوه شاشات معلقة"]},
+  {k:"press",img:"img/media/smf-press-01.webp",cat:"tv",chip:["Press","صحافة"],t:["Saudi Media Forum · Arab News","المنتدى السعودي للإعلام · Arab News"],n:"Arab News",l:["earned coverage","تغطية إعلامية"],alt:["Arab News coverage of the Saudi Media Forum","تغطية Arab News للمنتدى السعودي للإعلام"]},
+  {k:"fit",img:"img/media/smf-video-03.webp",cat:"tv",chip:["TV spot","إعلان تلفزيوني"],t:["Saudi Media Forum · end card","المنتدى السعودي للإعلام · خاتمة الإعلان"],n:"179M+",l:["campaign impressions","ظهور للحملة"],alt:["Saudi Media Forum TV spot end card","خاتمة إعلان المنتدى السعودي للإعلام"]},
+  {k:"dash",img:"img/tpac-overview.jpg",cat:"tv",chip:["Dashboard","لوحة متابعة"],t:["TPAC 2026 roadshow","جولة هيئة المسرح والفنون الأدائية 2026"],n:"168.1M",l:["paid impressions to 21 Dec","ظهور مدفوع حتى 21 ديسمبر"],alt:["TPAC 2026 media dashboard with client figures blurred","لوحة متابعة جولة هيئة المسرح مع إخفاء أرقام العميل"],card:[[["149.5%","149.5%"],["of booked impressions","من الظهور المحجوز"]],[["SAR 3.49","3.49 ريال"],["CPM, against SAR 5.32 booked","تكلفة الألف ظهور مقابل 5.32 ريال محجوزة"]]]}],
  media:{"smf":{"social":["img/media/smf-social-01.webp","img/media/smf-social-02.webp","img/media/smf-social-03.webp","img/media/smf-social-04.webp","img/media/smf-social-05.webp","img/media/smf-social-06.webp"],"press":["img/media/smf-press-01.webp","img/media/smf-press-02.webp","img/media/smf-press-03.webp","img/media/smf-press-04.webp"],"video":["img/media/smf-video-01.webp","img/media/smf-video-02.webp","img/media/smf-video-03.webp","img/media/smf-video-04.webp"],"ooh":["img/media/smf-ooh-01.webp","img/media/smf-ooh-02.webp","img/media/smf-ooh-03.webp","img/media/smf-ooh-04.webp","img/media/smf-ooh-05.webp"]},"iltiqaa":{"social":["img/media/iltiqaa-social-01.webp","img/media/iltiqaa-social-02.webp","img/media/iltiqaa-social-03.webp","img/media/iltiqaa-social-04.webp","img/media/iltiqaa-social-05.webp","img/media/iltiqaa-social-06.webp"],"press":["img/media/iltiqaa-press-01.webp","img/media/iltiqaa-press-02.webp","img/media/iltiqaa-press-03.webp","img/media/iltiqaa-press-04.webp","img/media/iltiqaa-press-05.webp"],"video":["img/media/iltiqaa-video-01.webp","img/media/iltiqaa-video-02.webp"]}},
  board:{taif:[["2","editions: 2022 and 2023","نسختان: 2022 و2023"],["Taif","festival city","مدينة المهرجان","الطائف"]],
   jax:[["Riyadh","festival city","مدينة المهرجان","الرياض"]],
@@ -907,8 +968,8 @@ const CI=["layers","pie","users","web","chart"],PI=["brief","target","plan","tre
 const res=w=>(RES[lang]||{})[w.id]||[];
 const ok=x=>!!x&&!(typeof x==="string"&&x[0]==="§");
 const LV0={en:["Live","photos","12+ yrs"],ar:["جارية","صورة","+12 سنة"]};
-const TX={en:{onair:"On air",bigLab:"Media budgets planned",tick:["Paid social","TV","Radio","Out-of-home","PR","Influencers","Search","Programmatic"],types:{social:"Social",press:"Press",video:"Video",ooh:"OOH",dash:"Dashboard",ground:"On ground"},cmp:"campaigns",st:"Visitors by stop",next:"Final report pending",stN:"Visitors: campaign report to 15 Dec 2026",work:"The work",media:"Media",story:"The story"},
-ar:{onair:"على الهواء",bigLab:"حجم الميزانيات الإعلامية التي أدرتها",tick:["الإعلان الرقمي المدفوع","التلفزيون","الإذاعة","الإعلانات الخارجية","العلاقات العامة","المؤثرون","محركات البحث","الشراء البرمجي"],types:{social:"منصات التواصل",press:"التغطية الصحفية",video:"الفيديو",ooh:"الإعلانات الخارجية",dash:"لوحة المتابعة",ground:"الحضور الميداني"},cmp:"حملة ومشروعًا",st:"الزوار حسب المحطة",next:"بانتظار التقرير الختامي",stN:"الزوار: حسب تقرير الحملة حتى 15 ديسمبر 2026",work:"الأعمال",media:"المواد الإعلامية",story:"تفاصيل المشروع"}};let T=TX.en;
+const TX={en:{onair:"On air",slide:"slide",styA:"Selected media work",styF:"Filter the slides",sPrev:"Previous slide",sNext:"Next slide",sF:{all:"All",social:"Social",camp:"Campaigns & OOH",event:"Events",tv:"TV, press & data"},bigLab:"Media budgets planned",tick:["Paid social","TV","Radio","Out-of-home","PR","Influencers","Search","Programmatic"],types:{social:"Social",press:"Press",video:"Video",ooh:"OOH",dash:"Dashboard",ground:"On ground"},cmp:"campaigns",st:"Visitors by stop",next:"Final report pending",stN:"Visitors: campaign report to 15 Dec 2026",work:"The work",media:"Media",story:"The story"},
+ar:{onair:"على الهواء",slide:"شريحة",styA:"أعمال إعلامية مختارة",styF:"تصفية الشرائح",sPrev:"الشريحة السابقة",sNext:"الشريحة التالية",sF:{all:"الكل",social:"منصات التواصل",camp:"حملات وإعلانات خارجية",event:"فعاليات",tv:"تلفزيون وصحافة وبيانات"},bigLab:"حجم الميزانيات الإعلامية التي أدرتها",tick:["الإعلان الرقمي المدفوع","التلفزيون","الإذاعة","الإعلانات الخارجية","العلاقات العامة","المؤثرون","محركات البحث","الشراء البرمجي"],types:{social:"منصات التواصل",press:"التغطية الصحفية",video:"الفيديو",ooh:"الإعلانات الخارجية",dash:"لوحة المتابعة",ground:"الحضور الميداني"},cmp:"حملة ومشروعًا",st:"الزوار حسب المحطة",next:"بانتظار التقرير الختامي",stN:"الزوار: حسب تقرير الحملة حتى 15 ديسمبر 2026",work:"الأعمال",media:"المواد الإعلامية",story:"تفاصيل المشروع"}};let T=TX.en;
 const MT=["social","press","video","ooh","dash"];
 const mediaOf=id=>{const m=CFG.media[id]||{},o=[];MT.forEach(k=>{if((m[k]||[]).length)o.push([k,m[k]])});const g=(CFG.photos[id]||[]).filter(s=>!/tpac-/.test(s));if(g.length)o.push(["ground",g]);return o};let LV=LV0.en,FE="";
 const bigFmt=n=>{const m=String(n).match(/^(\D*?)\s*(\d+(?:\.\d+)?)(.*)$/);if(!m)return esc(n);const pre=m[1].trim(),suf=m[3].trim(),ar=/[\u0600-\u06FF]/;
@@ -931,6 +992,22 @@ const DASH={
  note:["Totals add up each campaign’s own report; platforms count views and impressions their own way. Sources: campaign reports for Saudi Media Forum, Iltiqaa, Gipsy Kings, Saudi Made, LEARN and Zood; TPAC live dashboard to 21 Dec 2026, visitors from the TPAC report to 15 Dec.",
   "الإجماليات تجمع أرقام تقرير كل حملة، وكل منصة تحسب المشاهدات والظهور بطريقتها. المصادر: تقارير حملات المنتدى السعودي للإعلام والتقاء وجيبسي كينغز وصُنع في السعودية وليرن وزود، ولوحة متابعة جولة هيئة المسرح حتى 21 ديسمبر 2026، والزوار من تقرير الجولة حتى 15 ديسمبر."]
 };
+function heroStoryHTML(){
+ const ST=CFG.heroStory||[],a=lang==="ar"?1:0,FP=[[0,8,-9,0],[19,2,-3,90],[37,2,3,180],[56,8,9,270]];
+ const im=(src,k,cls,alt,sty)=>`<img${cls?` class="${cls}"`:""} ${k?"data-src":"src"}="${esc(src)}" alt="${esc(alt||"")}"${alt?"":' aria-hidden="true"'}${sty?` style="${sty}"`:""} decoding="async"${k?"":' fetchpriority="high"'}>`;
+ const body=(s,k)=>s.k==="quad"?`<div class="sfan">${s.imgs.map((x,q)=>im(x,k,"",q?"":s.alt[a],`inset-inline-start:${FP[q][0]}%;top:${FP[q][1]}%;--r:${FP[q][2]}deg;--d:${FP[q][3]}ms`)).join("")}</div>`
+  :s.k==="press"||s.k==="fit"?im(s.img,k,"sbg","")+im(s.img,k,"sfg",s.alt[a])
+  :s.k==="dash"?im(s.img,k,"sph sdim",s.alt[a])+`<div class="scard">${s.card.map(([n,l])=>`<div><b dir="ltr">${n[a]}</b><span>${l[a]}</span></div>`).join("")}</div>`
+  :im(s.img,k,"sph",s.alt[a]);
+ const cnt=c=>ST.filter(s=>c==="all"||s.cat===c).length;
+ return `<div class="sty-c"><div class="sty" role="region" aria-roledescription="carousel" aria-label="${T.styA}">
+ ${ST.map((s,k)=>`<div class="sl${k?"":" on"}" role="group" aria-roledescription="${T.slide}" aria-label="${k+1} / ${ST.length}">${body(s,k)}</div>`).join("")}
+ <div class="ssc t" aria-hidden="true"></div><div class="ssc b" aria-hidden="true"></div><div class="sgs" aria-hidden="true"></div>
+ <div class="stop" aria-live="off">${ST.map((s,k)=>`<p class="stc${k?"":" on"}"><span class="sch${s.cat==="social"?" soc":""}">${s.chip[a]}</span><span>${s.t[a]}</span></p>`).join("")}</div>
+ <div class="skps">${ST.map((s,k)=>`<p class="skp${k?"":" on"}">${s.n?`<b dir="ltr">${s.n}</b><span>${s.l[a]}</span>`:""}</p>`).join("")}</div>
+ <button class="sar sp" type="button" aria-label="${T.sPrev}">${ic(I.prev,"dx")}</button><button class="sar sn" type="button" aria-label="${T.sNext}">${ic(I.next,"dx")}</button>
+ </div><div class="sfl" role="group" aria-label="${T.styF}">${Object.entries(T.sF).map(([c,t])=>`<button class="sfc" type="button" data-sf="${c}" aria-pressed="${c==="all"}">${t}<small>${cnt(c)}</small></button>`).join("")}</div></div>`;
+}
 const dashHTML=()=>{const A=lang==="ar"?1:0,D=DASH,ser=k=>D.ser[k],nm=k=>ser(k)[A],col=k=>ser(k)[2];
  const stk=parts=>{const t=parts.reduce((a,p)=>a+p[1],0);return parts.length>1?`<div class="stk" aria-hidden="true">${parts.map(([k,x])=>`<span style="--w:${(x/t*100).toFixed(2)}%;background:${col(k)}" title="${esc(nm(k))}"></span>`).join("")}</div>`:`<div class="stk one" aria-hidden="true"><span style="--w:100%;background:${col(parts[0][0])}"></span></div>`};
  const used=[...new Set(D.kpis.flatMap(k=>k[2].map(p=>p[0])))];
@@ -985,14 +1062,14 @@ const draw=()=>{
 <nav id="mnav" aria-label="${L.menu}"><div class="grab" aria-hidden="true"></div>${navList()}<div class="acts"><a class="btn p" href="#contact">${L.contact}</a><a class="btn" ${cvHref()}>${ic(I.dl)}${L.cvS}</a></div></nav>
 <main id="main">
 <section class="band hv3" id="top" data-sec>
- <div class="hpx">${(CFG.heroPhotos||[]).map((s,i)=>`<figure class="${i?"":"on"}${s[3]==="fit"?" fit":""}">${s[3]==="fit"?`<img class="bg" src="${esc(s[0])}" alt="" loading="lazy" decoding="async" aria-hidden="true"><img class="fg" src="${esc(s[0])}" alt="" loading="lazy" decoding="async">`:`<img src="${esc(s[0])}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'} decoding="async">`}<figcaption>${esc(lang==="ar"?s[2]:s[1])}</figcaption></figure>`).join("")}
-  <span class="onair"><i></i>${T.onair}</span></div>
- <div class="w hero"><div class="hx">
+<div class="hg">
+ ${heroStoryHTML()}
+ <div class="hero"><div class="hx">
  <h1><span class="lt1">${T.bigLab}</span><span class="big" dir="${lang==="ar"?"rtl":"ltr"}">${bigFmt(L.bigN)}</span><span class="lt2 h1l">${L.h1}</span></h1>
  <div class="who"><img class="ava" src="img/abdullah-avatar.webp" alt="${L.porA}" width="240" height="240" decoding="async"><p class="nm">${L.name}<span>${L.role}</span></p></div><div class="av"><i></i>${L.av}</div>
  <div class="acts"><a class="btn p" href="#work">${L.vw}${ic(I.ar,"dx")}</a><a class="btn" ${cvHref()}>${ic(I.dl)}${L.cv}</a></div>
  ${CFG.cvUrl?"":`<div class="note">${v("§"+L.cvNote)}</div>`}</div></div>
-</section>
+</div></section>
 ${dashHTML()}
 <section class="band" id="scope" data-sec><div class="w"><h2 class="rv">${L.scopeH}</h2><p class="sub rv">${L.scopeS}</p>
  <ul class="scope">${L.cap.map(([t,d],i)=>`<li class="rv"><span class="si">${ic(I[(L.capI||CI)[i]]||I[CI[i%5]])}</span><h3>${t}</h3><p>${d}</p></li>`).join("")}</ul>
@@ -1095,7 +1172,25 @@ const bind=()=>{
  $("#cards").addEventListener("click",e=>{const b=e.target.closest("[data-case]");if(!b)return;pushed=true;location.hash="case-"+b.dataset.case});
  $("#tt").addEventListener("click",()=>{scrollTo({top:0,behavior:calm?"auto":"smooth"});$("#app a").focus({preventScroll:true})});
  const hero=$("#top"),tt=$("#tt");
- clearInterval(window.__hs);const hs=$$(".hpx figure");if(!calm&&hs.length>1){let k=0;window.__hs=setInterval(()=>{if(document.hidden)return;hs[k].classList.remove("on");k=(k+1)%hs.length;hs[k].classList.add("on")},4600)}
+ clearInterval(window.__hs);
+ const sty=$(".sty");if(sty){const ST=CFG.heroStory,sls=$$(".sty .sl"),tcs=$$(".sty .stc"),kps=$$(".sty .skp"),sgs=$(".sty .sgs"),stop=$(".sty .stop"),rtl=lang==="ar";
+  const LS={all:ST.map((_,k)=>k)};["social","camp","event","tv"].forEach(c=>LS[c]=ST.map((s,k)=>s.cat===c?k:-1).filter(k=>k>=0));
+  let f="all",i=0,pv=-1,n=0;
+  const ld=k=>{if(sls[k])sls[k].querySelectorAll("img[data-src]").forEach(m=>{m.src=m.dataset.src;m.removeAttribute("data-src")})};
+  const draw=()=>{const L=LS[f],p=L.indexOf(i);ld(i);ld(L[(p+1)%L.length]);
+   sls.forEach((el,k)=>{el.classList.toggle("on",k===i);el.classList.toggle("out",k===pv&&k!==i)});
+   tcs.forEach((el,k)=>el.classList.toggle("on",k===i));kps.forEach((el,k)=>el.classList.toggle("on",k===i));
+   sgs.innerHTML=L.map((k,x)=>`<span><i class="${k===i?(calm?"cur":"cur "+(n%2?"pb":"pa")):x<p?"dn":""}"></i></span>`).join("")};
+  const go=(d,man)=>{const L=LS[f],p=Math.max(0,L.indexOf(i));pv=i;i=L[(p+d+L.length)%L.length];n++;if(man)stop.setAttribute("aria-live","polite");draw()};
+  sgs.addEventListener("animationend",e=>{if(e.target.classList.contains("cur"))go(1)});
+  $(".sty .sp").addEventListener("click",()=>go(-1,1));$(".sty .sn").addEventListener("click",()=>go(1,1));
+  let x0=null;sty.addEventListener("touchstart",e=>{x0=e.touches[0].clientX},{passive:true});
+  sty.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)go((dx<0)!==rtl?1:-1,1)});
+  sty.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go((e.key==="ArrowRight")!==rtl?1:-1,1)}});
+  $$(".sfc").forEach(b=>b.addEventListener("click",()=>{f=b.dataset.sf;$$(".sfc").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));const j=LS[f][0];if(j!==i){pv=i;i=j;n++}draw()}));
+  draw();const all=()=>setTimeout(()=>sls.forEach((_,k)=>ld(k)),1200);
+  if(document.readyState==="complete")all();else addEventListener("load",all,{once:true});
+ }
  const hdr=$("#hdr");const onScroll=()=>{const p=scrollY>hero.offsetHeight*.8;tt.classList.toggle("on",p);document.body.classList.toggle("past",p);hdr.classList.toggle("sc",scrollY>8)};addEventListener("scroll",onScroll,{passive:true});onScroll();
  const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cur=e.target.id;$$("nav a[data-s]").forEach(a=>a.dataset.s===cur?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))}}),{rootMargin:"-45% 0px -50% 0px"});
  $$("[data-sec]").forEach(s=>so.observe(s));
